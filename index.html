@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#0f0c0a">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
     <title>Mohamed Ayman Photography | قائمة الباقات والأسعار</title>
 
     <!-- Optional Google Fonts (Progressive Enhancement when online; crisp system Arabic fonts used offline/iOS Quick Look) -->
@@ -15,54 +15,63 @@
 
     <!-- ==================== 100% SELF-CONTAINED CSS (iPhone, Android & Desktop Compatible) ==================== -->
     <style>
-        /* Color & Typography Tokens — White Primary Monochrome */
+        /* Color & Typography Tokens — First App Signature: Luxury Dark Obsidian & Warm Sunset Gold (Default) */
         :root {
-            --bg-page: #ffffff;
-            --bg-surface: #ffffff;
-            --bg-subtle: #f5f5f5;
-            --bg-hero-start: #ffffff;
-            --bg-hero-end: #f3f3f3;
-            --bg-header: rgba(255, 255, 255, 0.94);
-            --text-primary: #0a0a0a;
-            --text-secondary: #4a4a4a;
-            --text-muted: #737373;
-            --border-subtle: rgba(0, 0, 0, 0.12);
-            --border-strong: #0a0a0a;
-            --accent-bg: #0a0a0a;
-            --accent-text: #ffffff;
-            --accent-hover: #262626;
-            --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
-            --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.07);
-            --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.12);
+            --bg-page: #0f0c0a;
+            --bg-surface: #191411;
+            --bg-subtle: #241d18;
+            --bg-hero-start: #2b2118;
+            --bg-hero-end: #120e0b;
+            --bg-header: rgba(15, 12, 10, 0.92);
+            --text-primary: #fbf7f0;
+            --text-secondary: #d9cbb8;
+            --text-muted: #a69581;
+            --border-subtle: rgba(212, 168, 106, 0.22);
+            --border-strong: #d4a86a;
+            --accent-bg: #d4a86a;
+            --accent-text: #14100c;
+            --accent-hover: #e5be85;
+            --accent-gold: #d4a86a;
+            --accent-gold-soft: rgba(212, 168, 106, 0.14);
+            --gold-gradient: linear-gradient(135deg, #e5be85 0%, #b58448 100%);
+            --gold-text: #14100c;
+            --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.45);
+            --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.65);
+            --shadow-lg: 0 24px 58px rgba(0, 0, 0, 0.85);
             --font-ar: 'Cairo', -apple-system, BlinkMacSystemFont, 'SF Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
             --font-en: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
         }
 
-        /* Dark Mode Tokens (Optional Toggle) */
-        html.dark {
-            --bg-page: #050505;
-            --bg-surface: #0d0d0d;
-            --bg-subtle: #171717;
-            --bg-hero-start: #111111;
-            --bg-hero-end: #050505;
-            --bg-header: rgba(5, 5, 5, 0.92);
-            --text-primary: #ffffff;
-            --text-secondary: #d4d4d4;
-            --text-muted: #999999;
-            --border-subtle: rgba(255, 255, 255, 0.16);
-            --border-strong: #ffffff;
-            --accent-bg: #ffffff;
-            --accent-text: #050505;
-            --accent-hover: #e5e5e5;
-            --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.4);
-            --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.6);
-            --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.8);
+        /* Light Mode Tokens — Warm Cream & Golden Bronze (Optional Toggle) */
+        html.light {
+            --bg-page: #faf7f2;
+            --bg-surface: #ffffff;
+            --bg-subtle: #f3ece2;
+            --bg-hero-start: #fffdfa;
+            --bg-hero-end: #efe4d4;
+            --bg-header: rgba(250, 247, 242, 0.94);
+            --text-primary: #1f1813;
+            --text-secondary: #594b3e;
+            --text-muted: #8a7866;
+            --border-subtle: rgba(181, 132, 72, 0.24);
+            --border-strong: #b58448;
+            --accent-bg: #1f1813;
+            --accent-text: #fcf8f2;
+            --accent-hover: #362a21;
+            --accent-gold: #a67843;
+            --accent-gold-soft: rgba(181, 132, 72, 0.14);
+            --gold-gradient: linear-gradient(135deg, #cfa064 0%, #996c38 100%);
+            --gold-text: #ffffff;
+            --shadow-sm: 0 3px 12px rgba(54, 37, 20, 0.06);
+            --shadow-md: 0 14px 34px rgba(54, 37, 20, 0.10);
+            --shadow-lg: 0 22px 54px rgba(54, 37, 20, 0.15);
         }
 
-        /* Global Reset & Mobile Safe Rules */
+        /* Base Reset */
         *, *::before, *::after {
             box-sizing: border-box;
-            -webkit-tap-highlight-color: transparent;
+            margin: 0;
+            padding: 0;
         }
 
         html {
@@ -71,14 +80,13 @@
         }
 
         body {
-            margin: 0;
-            padding: 0;
+            font-family: var(--font-ar);
             background-color: var(--bg-page);
             color: var(--text-primary);
-            font-family: var(--font-ar);
-            line-height: 1.6;
+            line-height: 1.65;
+            min-height: 100vh;
             overflow-x: hidden;
-            transition: background-color 0.25s ease, color 0.25s ease;
+            transition: background-color 0.28s ease, color 0.28s ease;
         }
 
         a {
@@ -86,41 +94,44 @@
             text-decoration: none;
         }
 
-        button, input, select {
+        button, input, select, textarea {
             font-family: inherit;
+            color: inherit;
         }
 
         button {
             cursor: pointer;
+            border: none;
+            background: none;
         }
 
         svg {
-            display: block;
+            display: inline-block;
+            vertical-align: middle;
             flex-shrink: 0;
-            max-width: 100%;
         }
 
+        /* Layout Container */
         .container {
             width: 100%;
-            max-width: 1180px;
+            max-width: 1120px;
             margin: 0 auto;
-            padding: 0 16px;
+            padding: 0 18px;
         }
 
-        .font-luxury {
+        .en-serif {
             font-family: var(--font-en);
-            letter-spacing: 0.22em;
-            text-transform: uppercase;
+            letter-spacing: 0.14em;
         }
 
-        /* ==================== HEADER / NAVBAR ==================== */
+        /* ==================== HEADER ==================== */
         .site-header {
             position: sticky;
             top: 0;
-            z-index: 40;
+            z-index: 50;
             background: var(--bg-header);
-            -webkit-backdrop-filter: blur(14px);
             backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
             border-bottom: 1px solid var(--border-subtle);
         }
 
@@ -129,14 +140,13 @@
             align-items: center;
             justify-content: space-between;
             gap: 12px;
-            min-height: 68px;
-            padding: 8px 0;
+            padding: 12px 0;
         }
 
         .brand-link {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
             min-width: 0;
         }
 
@@ -144,8 +154,8 @@
             width: 40px;
             height: 40px;
             border-radius: 12px;
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            background: var(--gold-gradient);
+            color: var(--gold-text);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -156,36 +166,43 @@
         .brand-text {
             display: flex;
             flex-direction: column;
-            line-height: 1.15;
+            min-width: 0;
         }
 
-        .brand-name {
+        .brand-title {
             font-family: var(--font-en);
             font-size: 16px;
             font-weight: 700;
-            letter-spacing: 0.14em;
+            letter-spacing: 0.12em;
             color: var(--text-primary);
             white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
         }
 
         .brand-sub {
-            font-family: var(--font-en);
             font-size: 10px;
-            letter-spacing: 0.26em;
-            color: var(--text-muted);
+            letter-spacing: 0.24em;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            font-weight: 700;
         }
 
-        .desktop-nav {
+        .main-nav {
             display: none;
             align-items: center;
-            gap: 24px;
+            gap: 22px;
+        }
+
+        .main-nav a {
             font-size: 14px;
             font-weight: 600;
             color: var(--text-secondary);
+            transition: color 0.2s ease;
         }
 
-        .desktop-nav a:hover {
-            color: var(--text-primary);
+        .main-nav a:hover {
+            color: var(--accent-gold);
         }
 
         .header-actions {
@@ -204,48 +221,43 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 0;
-            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+            transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
         }
 
         .icon-btn:hover {
-            background: var(--accent-bg);
-            color: var(--accent-text);
-            border-color: var(--accent-bg);
+            border-color: var(--border-strong);
+            background: var(--bg-subtle);
+            transform: translateY(-1px);
         }
 
-        .header-social {
+        .header-cta {
             display: none;
-        }
-
-        .btn-primary-sm {
-            display: inline-flex;
             align-items: center;
-            gap: 6px;
-            padding: 9px 14px;
-            border-radius: 11px;
-            border: none;
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            gap: 7px;
+            padding: 9px 16px;
+            border-radius: 12px;
+            background: var(--gold-gradient);
+            color: var(--gold-text);
             font-size: 13px;
-            font-weight: 700;
-            white-space: nowrap;
-            transition: opacity 0.2s ease, transform 0.15s ease;
+            font-weight: 800;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s ease, filter 0.2s ease;
         }
 
-        .btn-primary-sm:active {
-            transform: scale(0.97);
+        .header-cta:hover {
+            transform: translateY(-1px);
+            filter: brightness(1.06);
         }
 
-        /* Theme Icon Toggle Visibility */
-        .icon-sun { display: none; }
-        .icon-moon { display: block; }
-        html.dark .icon-sun { display: block; }
-        html.dark .icon-moon { display: none; }
+        /* Theme Icon Toggle Visibility (Dark is default -> show Sun to switch to Light) */
+        .icon-sun { display: block; }
+        .icon-moon { display: none; }
+        html.light .icon-sun { display: none; }
+        html.light .icon-moon { display: block; }
 
         /* ==================== HERO SECTION ==================== */
         .hero-section {
-            padding: 24px 0 36px;
+            padding: 26px 0 38px;
         }
 
         .hero-card {
@@ -253,221 +265,170 @@
             overflow: hidden;
             border-radius: 26px;
             border: 1px solid var(--border-subtle);
-            background: linear-gradient(180deg, var(--bg-hero-start) 0%, var(--bg-hero-end) 100%);
-            padding: 36px 20px;
+            background:
+                radial-gradient(circle at 82% 12%, rgba(212, 168, 106, 0.22), transparent 48%),
+                radial-gradient(circle at 15% 88%, rgba(181, 132, 72, 0.16), transparent 44%),
+                linear-gradient(180deg, var(--bg-hero-start) 0%, var(--bg-hero-end) 100%);
+            padding: 40px 20px;
             text-align: center;
             box-shadow: var(--shadow-md);
-        }
-
-        .hero-aperture-bg {
-            position: absolute;
-            top: -80px;
-            left: -80px;
-            width: 240px;
-            height: 240px;
-            opacity: 0.08;
-            pointer-events: none;
-            color: var(--text-primary);
-            animation: slowSpin 40s linear infinite;
-        }
-
-        @keyframes slowSpin {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            max-width: 760px;
-            margin: 0 auto;
         }
 
         .hero-badge {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 6px 14px;
+            padding: 6px 16px;
             border-radius: 999px;
-            background: var(--bg-surface);
+            background: var(--accent-gold-soft);
             border: 1px solid var(--border-subtle);
+            color: var(--accent-gold);
             font-size: 12px;
             font-weight: 700;
-            color: var(--text-primary);
             margin-bottom: 18px;
         }
 
-        .hero-badge-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--accent-bg);
-        }
-
-        .hero-brand-label {
+        .hero-kicker {
             font-family: var(--font-en);
             font-size: 14px;
             letter-spacing: 0.3em;
-            color: var(--text-secondary);
-            margin: 0 0 8px;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            margin-bottom: 8px;
             font-weight: 700;
         }
 
         .hero-title {
-            font-size: 30px;
-            line-height: 1.25;
+            font-size: clamp(26px, 5vw, 44px);
             font-weight: 800;
-            margin: 0 0 14px;
+            line-height: 1.25;
+            margin-bottom: 14px;
             color: var(--text-primary);
-        }
-
-        .hero-title-sub {
-            display: block;
-            color: var(--text-secondary);
-            margin-top: 4px;
         }
 
         .hero-desc {
-            font-size: 14px;
+            max-width: 640px;
+            margin: 0 auto 26px;
+            font-size: 15px;
             color: var(--text-secondary);
-            max-width: 600px;
-            margin: 0 auto 24px;
         }
 
-        .hero-cta-row {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            margin-bottom: 20px;
-        }
-
-        .btn-hero-primary,
-        .btn-hero-secondary {
-            width: 100%;
-            max-width: 280px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            padding: 13px 22px;
-            border-radius: 14px;
-            font-size: 14px;
-            font-weight: 800;
-            transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
-        }
-
-        .btn-hero-primary {
-            background: var(--accent-bg);
-            color: var(--accent-text);
-            border: 1.5px solid var(--accent-bg);
-            box-shadow: var(--shadow-md);
-        }
-
-        .btn-hero-secondary {
-            background: var(--bg-surface);
-            color: var(--text-primary);
-            border: 1.5px solid var(--border-subtle);
-        }
-
-        .btn-hero-secondary:hover {
-            border-color: var(--border-strong);
-        }
-
-        /* Direct Clickable Social Media Pills */
-        .social-pills {
+        .hero-actions {
             display: flex;
             flex-wrap: wrap;
             align-items: center;
             justify-content: center;
-            gap: 8px;
-            margin-bottom: 28px;
+            gap: 12px;
+            margin-bottom: 26px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 24px;
+            border-radius: 14px;
+            background: var(--gold-gradient);
+            color: var(--gold-text);
+            font-size: 15px;
+            font-weight: 800;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s ease, filter 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 22px;
+            border-radius: 14px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-surface);
+            color: var(--text-primary);
+            font-size: 14px;
+            font-weight: 700;
+            transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            border-color: var(--border-strong);
+            background: var(--bg-subtle);
+        }
+
+        .hero-socials {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
         }
 
         .social-pill {
             display: inline-flex;
             align-items: center;
-            gap: 7px;
+            gap: 8px;
             padding: 8px 14px;
             border-radius: 999px;
             border: 1px solid var(--border-subtle);
-            background: var(--bg-surface);
-            color: var(--text-primary);
-            font-size: 12px;
-            font-weight: 700;
-            transition: all 0.2s ease;
+            background: rgba(25, 20, 17, 0.55);
+            color: var(--text-secondary);
+            font-size: 13px;
+            font-weight: 600;
+            transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+        }
+
+        html.light .social-pill {
+            background: rgba(255, 255, 255, 0.85);
         }
 
         .social-pill:hover {
-            background: var(--accent-bg);
-            color: var(--accent-text);
-            border-color: var(--accent-bg);
+            border-color: var(--border-strong);
+            color: var(--accent-gold);
+            transform: translateY(-1px);
         }
 
-        /* Hero Value Pillars */
-        .pillars-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-            padding-top: 22px;
-            border-top: 1px solid var(--border-subtle);
-        }
-
-        .pillar-item {
-            padding: 12px 10px;
-            border-radius: 14px;
-            background: var(--bg-surface);
-            border: 1px solid var(--border-subtle);
-        }
-
-        .pillar-title {
-            font-size: 15px;
-            font-weight: 800;
-            color: var(--text-primary);
-        }
-
-        .pillar-sub {
-            font-size: 11px;
-            color: var(--text-muted);
-            margin-top: 2px;
-        }
-
-        /* ==================== SECTIONS COMMON ==================== */
-        .section-block {
+        /* ==================== SECTION HEADERS ==================== */
+        .section {
             padding: 36px 0;
         }
 
-        .section-header {
+        .section-head {
             text-align: center;
-            max-width: 640px;
-            margin: 0 auto 32px;
+            margin-bottom: 28px;
         }
 
-        .section-eyebrow {
+        .section-en {
             font-family: var(--font-en);
             font-size: 13px;
             font-weight: 700;
-            letter-spacing: 0.3em;
-            color: var(--text-muted);
-            display: block;
+            letter-spacing: 0.28em;
+            color: var(--accent-gold);
+            text-transform: uppercase;
             margin-bottom: 6px;
         }
 
         .section-title {
-            font-size: 26px;
+            font-size: clamp(22px, 3.6vw, 32px);
             font-weight: 800;
-            margin: 0 0 8px;
-            color: var(--text-primary);
+            margin-bottom: 8px;
         }
 
-        .section-subtitle {
+        .section-sub {
             font-size: 14px;
-            color: var(--text-secondary);
-            margin: 0;
+            color: var(--text-muted);
+            max-width: 560px;
+            margin: 0 auto;
         }
 
-        /* ==================== PACKAGES GRID & CARDS ==================== */
+        /* ==================== PACKAGES GRID ==================== */
         .packages-grid {
             display: grid;
             grid-template-columns: 1fr;
@@ -475,300 +436,274 @@
             align-items: stretch;
         }
 
-        .package-card {
+        .pkg-card {
             position: relative;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 24px;
+            padding: 26px 22px;
             display: flex;
             flex-direction: column;
-            border-radius: 24px;
-            background: var(--bg-surface);
-            border: 1.5px solid var(--border-subtle);
-            padding: 24px 20px;
-            box-shadow: var(--shadow-md);
+            box-shadow: var(--shadow-sm);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
         }
 
-        .package-card.featured {
-            border: 2px solid var(--border-strong);
-            box-shadow: var(--shadow-lg);
+        .pkg-card.featured {
+            border-color: var(--border-strong);
+            box-shadow: var(--shadow-md);
         }
 
         .featured-ribbon {
             position: absolute;
             top: -13px;
-            right: 20px;
+            right: 22px;
             padding: 4px 14px;
             border-radius: 999px;
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            background: var(--gold-gradient);
+            color: var(--gold-text);
             font-size: 11px;
             font-weight: 800;
             box-shadow: var(--shadow-sm);
         }
 
-        .pkg-header {
+        .pkg-top {
             display: flex;
             align-items: flex-start;
             justify-content: space-between;
             gap: 12px;
-            padding-bottom: 18px;
-            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: 18px;
         }
 
         .pkg-tag {
             display: inline-block;
-            padding: 4px 10px;
-            border-radius: 8px;
+            padding: 5px 14px;
+            border-radius: 999px;
             font-family: var(--font-en);
-            font-size: 11px;
+            font-size: 12px;
             font-weight: 700;
-            letter-spacing: 0.2em;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
             margin-bottom: 8px;
         }
 
         .pkg-tag-solid {
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            background: var(--gold-gradient);
+            color: var(--gold-text);
         }
 
-        .pkg-tag-soft {
-            background: var(--bg-subtle);
-            color: var(--text-primary);
+        .pkg-tag-outline {
+            background: var(--accent-gold-soft);
             border: 1px solid var(--border-subtle);
+            color: var(--accent-gold);
         }
 
-        .pkg-title {
-            font-size: 24px;
+        .pkg-name {
+            font-size: 23px;
             font-weight: 800;
-            margin: 0;
-            color: var(--text-primary);
+            line-height: 1.3;
         }
 
-        .pkg-desc {
+        .pkg-subtitle {
             font-size: 13px;
             color: var(--text-muted);
-            margin: 4px 0 0;
+            margin-top: 3px;
         }
 
-        .pkg-icon-box {
-            width: 46px;
-            height: 46px;
-            border-radius: 14px;
+        /* Interactive Price Box */
+        .price-panel {
             background: var(--bg-subtle);
             border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            padding: 16px;
+            margin-bottom: 20px;
+        }
+
+        .price-row {
             display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .price-value {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--accent-gold);
+            line-height: 1.1;
+        }
+
+        .price-currency {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-right: 4px;
+        }
+
+        .deposit-chip {
+            display: inline-flex;
             align-items: center;
-            justify-content: center;
-            color: var(--text-primary);
-            flex-shrink: 0;
+            gap: 6px;
+            padding: 4px 11px;
+            border-radius: 999px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-secondary);
         }
 
-        /* Selector Controls */
-        .selector-group {
-            margin: 20px 0;
-        }
-
-        .selector-label {
-            display: block;
+        /* Toggle Pills (Full Day Promo / Session Album Sizes) */
+        .option-label {
             font-size: 12px;
             font-weight: 700;
             color: var(--text-muted);
             margin-bottom: 8px;
+            display: block;
         }
 
-        .option-grid-2 {
+        .segmented {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 8px;
-            padding: 6px;
-            border-radius: 16px;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border-subtle);
         }
 
-        .option-grid-3 {
-            display: grid;
+        .segmented.cols-3 {
             grid-template-columns: repeat(3, 1fr);
-            gap: 6px;
-            padding: 6px;
-            border-radius: 16px;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border-subtle);
         }
 
-        .tier-btn {
-            border: none;
-            background: transparent;
-            color: var(--text-secondary);
-            padding: 10px 6px;
+        .seg-btn {
+            padding: 10px 8px;
             border-radius: 12px;
-            text-align: center;
-            font-size: 12px;
-            font-weight: 700;
-            transition: all 0.2s ease;
-        }
-
-        .tier-btn .tier-sub {
-            display: block;
-            font-size: 11px;
-            font-weight: 600;
-            margin-top: 2px;
-            opacity: 0.85;
-        }
-
-        .tier-btn.is-active {
-            background: var(--accent-bg);
-            color: var(--accent-text);
-            box-shadow: var(--shadow-sm);
-        }
-
-        /* Price Summary Box */
-        .price-box {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            padding: 16px;
-            border-radius: 16px;
-            background: var(--bg-subtle);
             border: 1px solid var(--border-subtle);
-            margin-bottom: 20px;
-        }
-
-        .price-caption {
-            display: block;
-            font-size: 11px;
-            color: var(--text-muted);
-        }
-
-        .price-value-row {
-            display: flex;
-            align-items: baseline;
-            gap: 6px;
-            margin-top: 2px;
-        }
-
-        .price-amount {
-            font-size: 32px;
-            font-weight: 800;
-            line-height: 1.1;
-            color: var(--text-primary);
-        }
-
-        .price-currency {
+            background: var(--bg-surface);
+            color: var(--text-secondary);
             font-size: 13px;
             font-weight: 700;
-            color: var(--text-secondary);
-        }
-
-        .deposit-pill {
-            padding: 8px 12px;
-            border-radius: 12px;
-            background: var(--bg-surface);
-            border: 1px solid var(--border-subtle);
             text-align: center;
-        }
-
-        .deposit-val {
-            display: block;
-            font-size: 14px;
-            font-weight: 800;
-            color: var(--text-primary);
-        }
-
-        /* Visual Album Comparator */
-        .album-preview-box {
-            border-radius: 16px;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border-subtle);
-            padding: 14px;
-            margin-bottom: 20px;
-        }
-
-        .album-preview-head {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-            font-size: 12px;
-            margin-bottom: 12px;
-        }
-
-        .album-badge {
-            padding: 3px 10px;
-            border-radius: 999px;
-            background: var(--accent-bg);
-            color: var(--accent-text);
-            font-size: 11px;
-            font-weight: 700;
-        }
-
-        .album-stage {
-            height: 84px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .album-mockup {
-            height: 62px;
-            width: 112px;
-            border-radius: 8px;
-            background: linear-gradient(135deg, #222222 0%, #000000 55%, #1c1c1c 100%);
-            border: 2px solid #888888;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+            transition: all 0.2s ease;
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
-            position: relative;
-            transition: width 0.35s ease;
+            gap: 2px;
         }
 
-        .album-mockup.size-45 { width: 112px; }
-        .album-mockup.size-60 { width: 156px; }
-        .album-mockup.size-80 { width: 215px; }
+        .seg-btn small {
+            font-size: 11px;
+            font-weight: 600;
+            opacity: 0.85;
+        }
 
-        .album-spine {
+        .seg-btn:hover {
+            border-color: var(--border-strong);
+        }
+
+        .seg-btn.is-active {
+            background: var(--gold-gradient);
+            color: var(--gold-text);
+            border-color: transparent;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .seg-btn.is-active small {
+            color: var(--gold-text);
+            opacity: 0.92;
+        }
+
+        /* Visual Album Scale Preview */
+        .album-preview-box {
+            margin-top: 14px;
+            padding: 14px;
+            border-radius: 14px;
+            background: var(--bg-surface);
+            border: 1px dashed var(--border-subtle);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .album-visual-wrap {
+            width: 120px;
+            height: 62px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .album-book {
+            height: 44px;
+            width: 72px;
+            border-radius: 6px;
+            background: linear-gradient(135deg, #2d2219 0%, #140f0b 100%);
+            border: 1.5px solid var(--accent-gold);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #e5be85;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+            transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .album-book::before {
+            content: '';
             position: absolute;
             top: 0;
             bottom: 0;
             left: 50%;
             width: 1px;
-            background: rgba(255, 255, 255, 0.28);
+            background: rgba(212, 168, 106, 0.4);
         }
 
-        .album-dim-text {
-            font-size: 12px;
+        .album-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .album-info-top {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 3px;
+        }
+
+        .album-badge {
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: var(--gold-gradient);
+            color: var(--gold-text);
+            font-size: 11px;
             font-weight: 800;
-            color: #ffffff;
-            letter-spacing: 0.06em;
         }
 
         .album-sub-text {
-            font-family: var(--font-en);
-            font-size: 9px;
-            letter-spacing: 0.18em;
-            color: #bdbdbd;
+            font-size: 12px;
+            color: var(--text-muted);
         }
 
         /* Features List */
         .features-list {
             list-style: none;
-            margin: 0 0 24px;
-            padding: 0;
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 11px;
+            margin-bottom: 24px;
             flex: 1;
-            font-size: 14px;
-            color: var(--text-secondary);
         }
 
-        .feature-item {
+        .features-list li {
             display: flex;
             align-items: flex-start;
             gap: 10px;
+            font-size: 14px;
+            color: var(--text-secondary);
         }
 
         .check-circle {
@@ -776,213 +711,160 @@
             height: 20px;
             margin-top: 3px;
             border-radius: 50%;
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            background: var(--gold-gradient);
+            color: var(--gold-text);
             display: flex;
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
         }
 
-        .feature-item strong {
-            color: var(--text-primary);
-        }
-
         .promo-highlight {
-            display: none;
-            align-items: flex-start;
-            gap: 10px;
-            padding: 12px;
+            padding: 10px 12px;
             border-radius: 12px;
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            background: var(--accent-gold-soft);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-primary);
             font-weight: 700;
+            display: none;
         }
 
         .promo-highlight.is-visible {
             display: flex;
         }
 
-        .promo-highlight .check-circle {
-            background: var(--accent-text);
-            color: var(--accent-bg);
-        }
-
-        /* Card Action Buttons */
-        .card-cta-solid,
-        .card-cta-outline {
+        .pkg-book-btn {
             width: 100%;
-            padding: 14px 20px;
+            padding: 14px 18px;
             border-radius: 14px;
+            background: var(--gold-gradient);
+            color: var(--gold-text);
             font-size: 15px;
             font-weight: 800;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
-            transition: all 0.2s ease;
+            gap: 9px;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s ease, filter 0.2s ease;
         }
 
-        .card-cta-solid {
-            background: var(--accent-bg);
-            color: var(--accent-text);
-            border: 2px solid var(--accent-bg);
-        }
-
-        .card-cta-outline {
-            background: transparent;
-            color: var(--text-primary);
-            border: 2px solid var(--border-strong);
-        }
-
-        .card-cta-outline:hover {
-            background: var(--accent-bg);
-            color: var(--accent-text);
+        .pkg-book-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
         }
 
         /* ==================== JOURNEY STEPS ==================== */
-        .journey-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 14px;
-        }
-
-        .step-card {
-            border-radius: 18px;
-            padding: 18px;
-            background: var(--bg-surface);
-            border: 1px solid var(--border-subtle);
-            box-shadow: var(--shadow-sm);
-        }
-
-        .step-top {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 10px;
-        }
-
-        .step-num {
-            font-family: var(--font-en);
-            font-size: 24px;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-
-        .step-icon {
-            width: 34px;
-            height: 34px;
-            border-radius: 10px;
-            background: var(--bg-subtle);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 15px;
-            color: var(--text-primary);
-        }
-
-        .step-title {
-            font-size: 15px;
-            font-weight: 800;
-            margin: 0 0 6px;
-            color: var(--text-primary);
-        }
-
-        .step-desc {
-            font-size: 12.5px;
-            color: var(--text-secondary);
-            margin: 0;
-        }
-
-        /* ==================== COMPARISON TABLE ==================== */
-        .table-card {
-            border-radius: 22px;
-            border: 1px solid var(--border-subtle);
-            background: var(--bg-surface);
-            overflow: hidden;
-            box-shadow: var(--shadow-md);
-        }
-
-        .table-card-head {
-            padding: 20px;
-            border-bottom: 1px solid var(--border-subtle);
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-        }
-
-        .table-wrap {
-            width: 100%;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-
-        .compare-table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: right;
-            font-size: 13.5px;
-            min-width: 520px;
-        }
-
-        .compare-table th,
-        .compare-table td {
-            padding: 13px 16px;
-            border-bottom: 1px solid var(--border-subtle);
-        }
-
-        .compare-table thead th {
-            background: var(--bg-subtle);
-            color: var(--text-primary);
-            font-weight: 800;
-        }
-
-        .compare-table .col-center {
-            text-align: center;
-        }
-
-        .compare-table .col-featured-head {
-            background: var(--accent-bg);
-            color: var(--accent-text);
-        }
-
-        .compare-table .col-featured-cell {
-            background: var(--bg-subtle);
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-
-        .compare-table tr:last-child td {
-            border-bottom: none;
-            font-weight: 800;
-        }
-
-        /* ==================== NOTES & POLICY ==================== */
-        .notes-grid {
+        .steps-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 16px;
         }
 
-        .note-card {
+        .step-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 20px;
             display: flex;
             align-items: flex-start;
             gap: 14px;
-            padding: 20px;
-            border-radius: 22px;
+        }
+
+        .step-num {
+            width: 42px;
+            height: 42px;
+            border-radius: 13px;
+            background: var(--accent-gold-soft);
+            border: 1px solid var(--border-subtle);
+            color: var(--accent-gold);
+            font-family: var(--font-en);
+            font-size: 20px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .step-title {
+            font-size: 16px;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .step-desc {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* ==================== COMPARISON TABLE ==================== */
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            border-radius: 20px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-surface);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 540px;
+            text-align: right;
+        }
+
+        .compare-table th,
+        .compare-table td {
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border-subtle);
+            font-size: 14px;
+        }
+
+        .compare-table thead th {
+            background: var(--bg-subtle);
+            color: var(--accent-gold);
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .compare-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .compare-table tbody td:first-child {
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .compare-table tbody td {
+            color: var(--text-secondary);
+        }
+
+        /* ==================== NOTES & PAYMENT SPLIT ==================== */
+        .notes-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+
+        .note-card {
             background: var(--bg-surface);
             border: 1px solid var(--border-subtle);
-            box-shadow: var(--shadow-sm);
+            border-radius: 20px;
+            padding: 22px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
         }
 
         .note-icon {
             width: 44px;
             height: 44px;
             border-radius: 14px;
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            background: var(--gold-gradient);
+            color: var(--gold-text);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -992,104 +874,78 @@
         .note-title {
             font-size: 16px;
             font-weight: 800;
-            margin: 0 0 6px;
-            color: var(--text-primary);
+            margin-bottom: 6px;
         }
 
         .note-text {
-            font-size: 13.5px;
+            font-size: 14px;
             color: var(--text-secondary);
-            margin: 0;
         }
 
-        .payment-split {
+        .payment-split-bar {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: 1fr 1fr;
             gap: 8px;
             margin-top: 12px;
-            font-size: 11px;
-            font-weight: 800;
             text-align: center;
+            font-size: 12px;
+            font-weight: 800;
         }
 
         .split-now {
-            padding: 7px 6px;
-            border-radius: 8px;
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            padding: 8px 6px;
+            border-radius: 10px;
+            background: var(--gold-gradient);
+            color: var(--gold-text);
         }
 
         .split-later {
-            padding: 7px 6px;
-            border-radius: 8px;
+            padding: 8px 6px;
+            border-radius: 10px;
             background: var(--bg-subtle);
-            color: var(--text-primary);
             border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
         }
 
-        /* ==================== FOOTER & CONTACT CARDS ==================== */
-        .site-footer {
-            margin-top: 24px;
-            border-top: 1px solid var(--border-subtle);
-            background: var(--bg-subtle);
-            padding: 40px 0 calc(90px + env(safe-area-inset-bottom, 0px));
-            text-align: center;
+        /* ==================== UTILITY ACTION BAR ==================== */
+        .utility-bar {
+            margin-top: 22px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
         }
 
-        .footer-quote {
-            font-family: var(--font-en);
-            font-size: 20px;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            color: var(--text-primary);
-            margin: 0 0 8px;
-        }
-
-        .footer-hint {
-            font-size: 13px;
-            color: var(--text-muted);
-            margin: 0 0 26px;
-        }
-
+        /* ==================== CONTACT CARDS & FOOTER ==================== */
         .contact-grid {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 12px;
-            max-width: 920px;
-            margin: 0 auto 28px;
+            gap: 14px;
         }
 
         .contact-card {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            padding: 14px 16px;
-            border-radius: 16px;
             background: var(--bg-surface);
             border: 1px solid var(--border-subtle);
-            text-align: right;
-            transition: all 0.2s ease;
+            border-radius: 18px;
+            padding: 18px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
         }
 
         .contact-card:hover {
+            transform: translateY(-2px);
             border-color: var(--border-strong);
         }
 
-        .contact-card-link {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex: 1;
-            min-width: 0;
-        }
-
         .contact-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 11px;
-            background: var(--accent-bg);
-            color: var(--accent-text);
+            width: 44px;
+            height: 44px;
+            border-radius: 13px;
+            background: var(--gold-gradient);
+            color: var(--gold-text);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1097,1262 +953,1196 @@
         }
 
         .contact-meta {
+            display: flex;
+            flex-direction: column;
             min-width: 0;
-            overflow: hidden;
         }
 
         .contact-label {
-            display: block;
-            font-size: 11px;
-            color: var(--text-muted);
-        }
-
-        .contact-val {
-            display: block;
-            font-size: 14px;
-            font-weight: 800;
-            color: var(--text-primary);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        .copy-mini-btn {
-            border: none;
-            background: var(--bg-subtle);
-            color: var(--text-primary);
-            width: 34px;
-            height: 34px;
-            border-radius: 9px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .copyright {
             font-size: 12px;
             color: var(--text-muted);
+            font-weight: 600;
         }
 
-        /* ==================== MOBILE STICKY BOTTOM BAR ==================== */
-        .mobile-sticky-bar {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            z-index: 35;
-            background: var(--bg-header);
-            -webkit-backdrop-filter: blur(12px);
-            backdrop-filter: blur(12px);
-            border-top: 1px solid var(--border-subtle);
-            padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .sticky-wa-btn {
-            flex: 1;
-            padding: 12px 14px;
-            border-radius: 12px;
-            border: none;
-            background: var(--accent-bg);
-            color: var(--accent-text);
-            font-size: 13.5px;
+        .contact-value {
+            font-size: 15px;
             font-weight: 800;
+            color: var(--text-primary);
+            direction: ltr;
+            text-align: right;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .site-footer {
+            margin-top: 32px;
+            padding: 28px 0 36px;
+            border-top: 1px solid var(--border-subtle);
             text-align: center;
         }
 
-        .sticky-copy-btn {
-            padding: 12px 14px;
-            border-radius: 12px;
-            border: 1.5px solid var(--border-subtle);
-            background: var(--bg-surface);
-            color: var(--text-primary);
-            font-size: 13px;
+        .footer-tagline {
+            font-family: var(--font-en);
+            font-size: 15px;
+            letter-spacing: 0.26em;
+            color: var(--accent-gold);
             font-weight: 700;
-            white-space: nowrap;
+            margin-bottom: 8px;
         }
 
-        /* ==================== MODALS (HIDDEN BY DEFAULT EVEN WITHOUT JS) ==================== */
+        .footer-copy {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* ==================== MODALS ==================== */
         .modal-backdrop {
             position: fixed;
             inset: 0;
-            z-index: 60;
-            background: rgba(0, 0, 0, 0.78);
-            -webkit-backdrop-filter: blur(4px);
-            backdrop-filter: blur(4px);
+            z-index: 100;
+            background: rgba(0, 0, 0, 0.72);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
             display: none;
             align-items: center;
             justify-content: center;
             padding: 16px;
+            overflow-y: auto;
         }
 
         .modal-backdrop.is-open {
             display: flex;
         }
 
-        .modal-panel {
-            position: relative;
+        .modal-box {
             width: 100%;
-            max-width: 540px;
-            max-height: 90vh;
-            overflow-y: auto;
-            border-radius: 24px;
+            max-width: 520px;
             background: var(--bg-surface);
-            border: 1px solid var(--border-subtle);
+            border: 1px solid var(--border-strong);
+            border-radius: 22px;
             padding: 24px 20px;
             box-shadow: var(--shadow-lg);
+            max-height: 92vh;
+            overflow-y: auto;
+        }
+
+        .modal-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .modal-title {
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--text-primary);
         }
 
         .modal-close {
-            position: absolute;
-            top: 16px;
-            left: 16px;
             width: 34px;
             height: 34px;
             border-radius: 10px;
-            border: none;
             background: var(--bg-subtle);
             color: var(--text-primary);
-            font-size: 15px;
-            font-weight: 700;
-            display: flex;
+            display: inline-flex;
             align-items: center;
             justify-content: center;
+            font-size: 18px;
+            font-weight: 700;
         }
 
-        .form-stack {
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            margin-top: 16px;
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 6px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 11px 13px;
+            border-radius: 12px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-subtle);
+            color: var(--text-primary);
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .form-control:focus {
+            border-color: var(--border-strong);
         }
 
         .form-grid-2 {
             display: grid;
-            grid-template-columns: 1fr;
-            gap: 12px;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
         }
 
-        .form-grid-3 {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 8px;
-        }
-
-        .field-label {
-            display: block;
-            font-size: 12px;
-            font-weight: 700;
-            color: var(--text-secondary);
-            margin-bottom: 5px;
-        }
-
-        .field-input {
-            width: 100%;
-            padding: 11px 13px;
-            border-radius: 12px;
-            border: 1.5px solid var(--border-subtle);
-            background: var(--bg-page);
-            color: var(--text-primary);
-            font-size: 14px;
-            outline: none;
-        }
-
-        .field-input:focus {
-            border-color: var(--border-strong);
-        }
-
-        .quote-summary-box {
-            border-radius: 14px;
+        .summary-box {
             background: var(--bg-subtle);
             border: 1px solid var(--border-subtle);
+            border-radius: 14px;
             padding: 14px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            font-size: 13px;
+            margin: 16px 0;
         }
 
-        .quote-row {
+        .summary-line {
             display: flex;
             align-items: center;
             justify-content: space-between;
+            font-size: 13px;
             color: var(--text-secondary);
+            margin-bottom: 6px;
         }
 
-        .quote-row.divider {
+        .summary-line:last-child {
+            margin-bottom: 0;
             padding-top: 8px;
-            border-top: 1px solid var(--border-subtle);
+            border-top: 1px dashed var(--border-subtle);
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--accent-gold);
         }
 
-        .quote-row strong {
-            color: var(--text-primary);
-        }
-
-        .modal-btn-row {
+        .modal-actions {
             display: flex;
-            flex-direction: column;
-            gap: 8px;
-            padding-top: 4px;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .modal-actions > * {
+            flex: 1;
+            min-width: 140px;
         }
 
         /* ==================== TOAST NOTIFICATION ==================== */
-        .toast-wrap {
+        .toast {
             position: fixed;
-            top: 78px;
+            bottom: 22px;
             left: 50%;
-            transform: translateX(-50%) translateY(8px);
-            z-index: 70;
+            transform: translateX(-50%) translateY(20px);
+            z-index: 200;
+            background: var(--gold-gradient);
+            color: var(--gold-text);
+            padding: 11px 22px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 800;
+            box-shadow: var(--shadow-lg);
             opacity: 0;
             pointer-events: none;
             transition: opacity 0.25s ease, transform 0.25s ease;
+            white-space: nowrap;
+            max-width: 92vw;
+            overflow: hidden;
+            text-overflow: ellipsis;
         }
 
-        .toast-wrap.is-visible {
+        .toast.is-visible {
             opacity: 1;
             transform: translateX(-50%) translateY(0);
         }
 
-        .toast-box {
-            padding: 10px 18px;
-            border-radius: 14px;
-            background: var(--accent-bg);
-            color: var(--accent-text);
-            font-size: 13px;
-            font-weight: 700;
-            box-shadow: var(--shadow-lg);
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            white-space: nowrap;
-        }
-
-        /* ==================== RESPONSIVE BREAKPOINTS (Tablet & Desktop) ==================== */
-        @media (min-width: 640px) {
-            .container { padding: 0 24px; }
-            .header-social { display: inline-flex; }
-            .brand-name { font-size: 19px; }
-            .hero-card { padding: 54px 36px; }
-            .hero-title { font-size: 44px; }
-            .hero-desc { font-size: 16px; }
-            .hero-cta-row { flex-direction: row; }
-            .btn-hero-primary, .btn-hero-secondary { width: auto; min-width: 210px; }
-            .journey-grid { grid-template-columns: repeat(2, 1fr); }
-            .notes-grid { grid-template-columns: repeat(2, 1fr); }
-            .contact-grid { grid-template-columns: repeat(3, 1fr); }
-            .form-grid-2 { grid-template-columns: repeat(2, 1fr); }
-            .modal-btn-row { flex-direction: row; }
-            .modal-btn-row .card-cta-solid { flex: 1; }
-            .mobile-sticky-bar { display: none; }
-            .site-footer { padding-bottom: 44px; }
-        }
-
+        /* ==================== RESPONSIVE BREAKPOINTS ==================== */
         @media (min-width: 768px) {
-            .pillars-grid { grid-template-columns: repeat(4, 1fr); }
-            .section-title { font-size: 32px; }
-            .package-card { padding: 30px 28px; }
-        }
-
-        @media (min-width: 1024px) {
-            .desktop-nav { display: flex; }
-            .packages-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; }
-            .journey-grid { grid-template-columns: repeat(5, 1fr); }
-            .hero-title { font-size: 52px; }
+            .main-nav {
+                display: flex;
+            }
+            .header-cta {
+                display: inline-flex;
+            }
+            .hero-card {
+                padding: 54px 40px;
+            }
+            .packages-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .steps-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .notes-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .contact-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
         }
 
         /* ==================== PRINT / PDF STYLES ==================== */
         @media print {
-            .no-print { display: none !important; }
-            body { background: #ffffff !important; color: #000000 !important; }
-            .package-card, .step-card, .table-card, .note-card, .hero-card {
+            body {
+                background: #ffffff !important;
+                color: #111111 !important;
+            }
+            .site-header,
+            .utility-bar,
+            .modal-backdrop,
+            .toast,
+            .hero-actions {
+                display: none !important;
+            }
+            .hero-card,
+            .pkg-card,
+            .note-card,
+            .contact-card,
+            .table-wrap {
                 box-shadow: none !important;
-                border: 1.5px solid #000000 !important;
+                border: 1px solid #cccccc !important;
+                background: #ffffff !important;
+                color: #111111 !important;
                 break-inside: avoid;
+            }
+            .price-panel,
+            .summary-box {
+                background: #f6f3ee !important;
+            }
+            .price-value,
+            .hero-kicker,
+            .section-en {
+                color: #8c6230 !important;
+            }
+            .text-secondary,
+            .features-list li,
+            .note-text {
+                color: #222222 !important;
             }
         }
     </style>
 </head>
 <body>
 
-    <!-- ==================== TOP NAVIGATION BAR ==================== -->
-    <header class="site-header no-print">
-        <div class="container">
-            <div class="header-inner">
-                <!-- Brand Monogram & Title -->
-                <a href="#top" class="brand-link">
-                    <div class="brand-icon">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="9"/>
-                            <line x1="14.31" y1="8" x2="20.05" y2="17.94"/>
-                            <line x1="9.69" y1="8" x2="21.17" y2="8"/>
-                            <line x1="7.38" y1="12" x2="13.12" y2="2.06"/>
-                            <line x1="9.69" y1="16" x2="3.95" y2="6.06"/>
-                            <line x1="14.31" y1="16" x2="2.83" y2="16"/>
-                            <line x1="16.62" y1="12" x2="10.88" y2="21.94"/>
-                        </svg>
-                    </div>
-                    <div class="brand-text">
-                        <span class="brand-name">MOHAMED AYMAN</span>
-                        <span class="brand-sub">PHOTOGRAPHY</span>
-                    </div>
+    <!-- ==================== HEADER ==================== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand-link">
+                <div class="brand-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="14.31" y1="8" x2="20.05" y2="17.94"></line>
+                        <line x1="9.69" y1="8" x2="21.17" y2="8"></line>
+                        <line x1="7.38" y1="12" x2="13.12" y2="2.06"></line>
+                        <line x1="9.69" y1="16" x2="3.95" y2="6.06"></line>
+                        <line x1="14.31" y1="16" x2="2.83" y2="16"></line>
+                        <line x1="16.62" y1="12" x2="10.88" y2="21.94"></line>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">MOHAMED AYMAN</span>
+                    <span class="brand-sub">PHOTOGRAPHY</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" aria-label="التنقل الرئيسي">
+                <a href="#packages">الباقات والأسعار</a>
+                <a href="#journey">رحلة التصوير</a>
+                <a href="#comparison">مقارنة الباقات</a>
+                <a href="#notes">شروط الحجز</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Direct Facebook Link -->
+                <a id="headerFbLink" href="https://www.facebook.com/share/1N9AyonDdW/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="icon-btn" title="صفحة فيسبوك">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.55c0-.93.26-1.56 1.59-1.56h1.7V3.13c-.3-.04-1.31-.13-2.49-.13-2.46 0-4.15 1.5-4.15 4.26v2.34H7.35v3.2h2.8V21h3.35z"/>
+                    </svg>
                 </a>
 
-                <!-- Desktop Navigation -->
-                <nav class="desktop-nav">
-                    <a href="#packages">الباقات والأسعار</a>
-                    <a href="#journey">رحلة التصوير</a>
-                    <a href="#comparison">مقارنة الباقات</a>
-                    <a href="#notes">شروط الحجز</a>
-                    <a href="#contact">تواصل معنا</a>
-                </nav>
+                <!-- Direct Instagram Link -->
+                <a id="headerIgLink" href="https://www.instagram.com/mohamedphotography" target="_blank" rel="noopener noreferrer" class="icon-btn" title="حساب إنستغرام">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
 
-                <!-- Action Buttons -->
-                <div class="header-actions">
-                    <!-- Direct Facebook Link -->
-                    <a id="headerFacebookLink" href="https://www.facebook.com/share/1N9AyonDdW/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" title="صفحة فيسبوك" class="icon-btn header-social">
-                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/></svg>
-                    </a>
+                <!-- Theme Toggle -->
+                <button id="themeToggleBtn" type="button" class="icon-btn" title="تبديل الوضع الداكن / الفاتح" aria-label="تبديل المظهر">
+                    <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <line x1="12" y1="2" x2="12" y2="4"></line>
+                        <line x1="12" y1="20" x2="12" y2="22"></line>
+                        <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+                        <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+                        <line x1="2" y1="12" x2="4" y2="12"></line>
+                        <line x1="20" y1="12" x2="22" y2="12"></line>
+                        <line x1="6.34" y1="17.66" x2="4.93" y2="19.07"></line>
+                        <line x1="19.07" y1="4.93" x2="17.66" y2="6.34"></line>
+                    </svg>
+                    <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
 
-                    <!-- Direct Instagram Link -->
-                    <a id="headerInstagramLink" href="https://www.instagram.com/mohamedphotography" target="_blank" rel="noopener noreferrer" title="حساب إنستغرام" class="icon-btn header-social">
-                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                    </a>
+                <!-- Photographer Settings Button -->
+                <button id="openAdminBtn" type="button" class="icon-btn" title="إعدادات المصور وتعديل الأسعار" aria-label="إعدادات المصور">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                    </svg>
+                </button>
 
-                    <!-- Theme Switcher -->
-                    <button id="themeToggleBtn" type="button" title="تبديل المظهر الأبيض / الأسود" class="icon-btn">
-                        <svg class="icon-sun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-                        </svg>
-                        <svg class="icon-moon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                        </svg>
-                    </button>
-
-                    <!-- Photographer Quick Settings -->
-                    <button id="openAdminBtn" type="button" title="تعديل الأسعار والروابط" class="icon-btn">
-                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
-                            <circle cx="12" cy="12" r="3"/>
-                        </svg>
-                    </button>
-
-                    <!-- Quick Book CTA -->
-                    <a href="https://wa.me/201143049972" id="headerBookBtn" onclick="event.preventDefault(); openBookingModal();" class="btn-primary-sm">
-                        <span>احجز موعدك</span>
-                        <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-                        </svg>
-                    </a>
-                </div>
+                <!-- Quick Book CTA -->
+                <a href="https://wa.me/201143049972" class="header-cta" onclick="event.preventDefault(); openBookingModal('fullday');">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    <span>احجز موعدك</span>
+                </a>
             </div>
         </div>
     </header>
 
     <!-- ==================== HERO SECTION ==================== -->
-    <section id="top" class="hero-section">
-        <div class="container">
-            <div class="hero-card">
-                <!-- Subtle Rotating Aperture Decoration (Explicit Size to prevent iOS Quick Look overflow) -->
-                <svg class="hero-aperture-bg no-print" width="240" height="240" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.9" aria-hidden="true">
-                    <circle cx="100" cy="100" r="90" stroke-dasharray="6 6"/>
-                    <circle cx="100" cy="100" r="68"/>
-                    <circle cx="100" cy="100" r="42" stroke-dasharray="3 5"/>
-                    <line x1="100" y1="10" x2="100" y2="190"/>
-                    <line x1="10" y1="100" x2="190" y2="100"/>
-                    <line x1="36" y1="36" x2="164" y2="164"/>
-                    <line x1="164" y1="36" x2="36" y2="164"/>
-                </svg>
-
-                <div class="hero-content">
+    <main id="top">
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-card">
                     <div class="hero-badge">
-                        <span class="hero-badge-dot"></span>
-                        <span>قائمة الباقات الرسمية وعروض التصوير الاحترافي</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+                        </svg>
+                        <span>قائمة الباقات والأسعار الرسمية</span>
                     </div>
-
-                    <p class="hero-brand-label">MOHAMED AYMAN PHOTOGRAPHY</p>
-
-                    <h1 class="hero-title">
-                        نُخلّد أجمل لحظاتك
-                        <span class="hero-title-sub">بإبداع واحترافية استثنائية</span>
-                    </h1>
-
+                    <p class="hero-kicker">MOHAMED AYMAN PHOTOGRAPHY</p>
+                    <h1 class="hero-title">نوثّق أجمل لحظاتك بلمسة فنية لا تُنسى</h1>
                     <p class="hero-desc">
-                        اكتشف باقات تصوير الأفراح وجلسات التصوير المصممة بعناية لتوثيق كل تفصيلة من يومك — من لحظات التحضير الأولى وحتى آخر لحظة في الفرح.
+                        اختر الباقة المناسبة ليوم زفافك أو جلسة التصوير الخاصة بك، مع حساب فوري للعربون، ومعاينة تفاعلية لمقاسات الألبوم، وحجز مباشر ومنسّق عبر واتساب.
                     </p>
 
-                    <!-- Primary Hero Actions -->
-                    <div class="hero-cta-row no-print">
-                        <a href="#packages" class="btn-hero-primary">استعراض الباقات والأسعار</a>
-                        <button type="button" onclick="window.print()" class="btn-hero-secondary">
-                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+                    <div class="hero-actions">
+                        <a href="#packages" class="btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                                <circle cx="12" cy="13" r="4"></circle>
                             </svg>
-                            <span>حفظ القائمة كملف PDF</span>
-                        </button>
-                    </div>
-
-                    <!-- Direct Clickable Social Links (Work on iPhone, Android & Desktop) -->
-                    <div class="social-pills no-print">
-                        <a id="heroFacebookLink" href="https://www.facebook.com/share/1N9AyonDdW/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-pill">
-                            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/></svg>
-                            <span>صفحة فيسبوك ↗</span>
+                            <span>استعراض الباقات والأسعار</span>
                         </a>
-                        <a id="heroInstagramLink" href="https://www.instagram.com/mohamedphotography" target="_blank" rel="noopener noreferrer" class="social-pill">
-                            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                            <span>حساب إنستغرام ↗</span>
-                        </a>
-                        <a id="heroWhatsappLink" href="https://wa.me/201143049972" target="_blank" rel="noopener noreferrer" class="social-pill">
-                            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.87 11.87 0 005.76 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.88-9.91 9.88zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
-                            <span>واتساب مباشر ↗</span>
+                        <a id="heroWaQuick" href="https://wa.me/201143049972" class="btn-secondary" onclick="event.preventDefault(); openBookingModal('fullday');">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            <span>احجز الآن عبر واتساب</span>
                         </a>
                     </div>
 
-                    <!-- Value Pillars -->
-                    <div class="pillars-grid">
-                        <div class="pillar-item">
-                            <div class="pillar-title">عدد مفتوح</div>
-                            <div class="pillar-sub">من الصور الاحترافية</div>
-                        </div>
-                        <div class="pillar-item">
-                            <div class="pillar-title">فلاشة خاصة</div>
-                            <div class="pillar-sub">لتسليم جميع الصور</div>
-                        </div>
-                        <div class="pillar-item">
-                            <div class="pillar-title">ألبومات فاخرة</div>
-                            <div class="pillar-sub">مقاسات حتى 30×80</div>
-                        </div>
-                        <div class="pillar-item">
-                            <div class="pillar-title">تغطية شاملة</div>
-                            <div class="pillar-sub">من التحضير لآخر الفرح</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== PACKAGES SECTION ==================== -->
-    <section id="packages" class="section-block">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow">PACKAGES</span>
-                <h2 class="section-title">اختر الباقة المناسبة لمناسبتك</h2>
-                <p class="section-subtitle">
-                    تصفح تفاصيل كل باقة وقارن بين الخيارات ومقاسات الألبومات مع حساب تلقائي لقيمة العربون المطلوب لتأكيد الحجز.
-                </p>
-            </div>
-
-            <div class="packages-grid">
-                <!-- ========== CARD 1: FULL DAY PACKAGE ========== -->
-                <article class="package-card featured">
-                    <div class="featured-ribbon">★ الأكثر طلباً لحفلات الزفاف</div>
-
-                    <div class="pkg-header">
-                        <div>
-                            <span class="pkg-tag pkg-tag-solid">FULL DAY</span>
-                            <h3 class="pkg-title">باقة اليوم الكامل</h3>
-                            <p class="pkg-desc">تغطية متكاملة ليوم الزفاف من البداية للنهاية</p>
-                        </div>
-                        <div class="pkg-icon-box">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm0 0v2a1 1 0 001 1h12a1 1 0 001-1v-2"/>
+                    <div class="hero-socials">
+                        <a id="heroFbPill" href="https://www.facebook.com/share/1N9AyonDdW/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-pill">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.55c0-.93.26-1.56 1.59-1.56h1.7V3.13c-.3-.04-1.31-.13-2.49-.13-2.46 0-4.15 1.5-4.15 4.26v2.34H7.35v3.2h2.8V21h3.35z"/>
                             </svg>
-                        </div>
-                    </div>
-
-                    <!-- Interactive Promo Selector (Default Active Class Set in HTML for No-JS Viewers) -->
-                    <div class="selector-group">
-                        <span class="selector-label">اختر نوع الباقة (مع أو بدون فيديو برومو):</span>
-                        <div class="option-grid-2">
-                            <button type="button" id="fullDayNoPromoBtn" onclick="selectFullDayOption('no_promo')" class="tier-btn is-active">
-                                <span>بدون برومو</span>
-                                <span id="fullDayNoPromoBtnPrice" class="tier-sub">10,000 L.E</span>
-                            </button>
-                            <button type="button" id="fullDayWithPromoBtn" onclick="selectFullDayOption('with_promo')" class="tier-btn">
-                                <span>بالبرومو السينمائي ✦</span>
-                                <span id="fullDayWithPromoBtnPrice" class="tier-sub">15,000 L.E</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Dynamic Price & Deposit Box -->
-                    <div class="price-box">
-                        <div>
-                            <span class="price-caption">السعر الإجمالي للباقة</span>
-                            <div class="price-value-row">
-                                <span id="fullDayActivePrice" class="price-amount">10,000</span>
-                                <span class="price-currency">ج.م (L.E)</span>
-                            </div>
-                        </div>
-                        <div class="deposit-pill">
-                            <span class="price-caption">عربون الحجز (50%)</span>
-                            <span id="fullDayDeposit" class="deposit-val">5,000 ج.م</span>
-                        </div>
-                    </div>
-
-                    <!-- Features Checklist -->
-                    <ul class="features-list">
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span><strong>تصوير طوال اليوم</strong> بتغطية شاملة ومستمرة.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span>نبدأ بتصوير <strong>الإكسسوارات والميكب والفستان والبدلة</strong> ولحظة <strong>الفيرست لوك (First Look)</strong>.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span>تصوير السيشن بـ <strong>عدد صور مفتوح</strong>.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span><strong>تصوير القاعة كاملة</strong> من الزفة لحد آخر الفرح.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span>تسليم جميع الصور على <strong>فلاشة</strong> بجودة عالية.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span>ألبوم مطبوع فاخر مقاس <strong>30×45</strong>.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span>تابلوه مطبوع مقاس <strong>40×50</strong>.</span>
-                        </li>
-                        <li id="promoFeatureItem" class="promo-highlight">
-                            <span class="check-circle"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg></span>
-                            <span>مشمول: فيديو برومو سينمائي احترافي لتوثيق أجمل لقطات اليوم!</span>
-                        </li>
-                    </ul>
-
-                    <!-- CTA works with Modal when JS runs, and falls back directly to WhatsApp if previewed in iOS Quick Look -->
-                    <a id="bookFullDayLink" href="https://wa.me/201143049972?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Mohamed%20Ayman%20Photography%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%20(Full%20Day)"
-                        onclick="event.preventDefault(); bookSelectedFullDay();" class="card-cta-solid no-print">
-                        <span>احجز باقة اليوم الكامل الآن</span>
-                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-                    </a>
-                </article>
-
-                <!-- ========== CARD 2: PHOTO SESSION PACKAGE ========== -->
-                <article class="package-card">
-                    <div class="pkg-header">
-                        <div>
-                            <span class="pkg-tag pkg-tag-soft">PHOTO SESSION</span>
-                            <h3 class="pkg-title">باقة السيشن</h3>
-                            <p class="pkg-desc">جلسة تصوير احترافية للخطوبة أو كتب الكتاب أو الزفاف</p>
-                        </div>
-                        <div class="pkg-icon-box">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
-                                <circle cx="12" cy="13" r="3"/>
+                            <span>Mohamed Ayman Photography</span>
+                        </a>
+                        <a id="heroIgPill" href="https://www.instagram.com/mohamedphotography" target="_blank" rel="noopener noreferrer" class="social-pill">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                             </svg>
-                        </div>
+                            <span dir="ltr">@mohamedphotography</span>
+                        </a>
                     </div>
+                </div>
+            </div>
+        </section>
 
-                    <!-- Interactive Album Size Tier Selector -->
-                    <div class="selector-group">
-                        <span class="selector-label">اختر مقاس الألبوم المطبوع:</span>
-                        <div class="option-grid-3">
-                            <button type="button" id="sessionTier45Btn" onclick="selectSessionTier('30x45')" class="tier-btn is-active">
-                                <span>ألبوم 30×45</span>
-                                <span id="sessionTier45Price" class="tier-sub">4,500 L.E</span>
-                            </button>
-                            <button type="button" id="sessionTier60Btn" onclick="selectSessionTier('30x60')" class="tier-btn">
-                                <span>ألبوم 30×60</span>
-                                <span id="sessionTier60Price" class="tier-sub">5,000 L.E</span>
-                            </button>
-                            <button type="button" id="sessionTier80Btn" onclick="selectSessionTier('30x80')" class="tier-btn">
-                                <span>ألبوم 30×80</span>
-                                <span id="sessionTier80Price" class="tier-sub">6,000 L.E</span>
-                            </button>
+        <!-- ==================== PACKAGES SECTION ==================== -->
+        <section id="packages" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-en">P A C K A G E S</p>
+                    <h2 class="section-title">اختر باقة التصوير المناسبة لك</h2>
+                    <p class="section-sub">اضغط على الخيارات داخل كل باقة لمشاهدة السعر وقيمة العربون (50%) بشكل فوري</p>
+                </div>
+
+                <div class="packages-grid">
+                    <!-- ===== PACKAGE 1: FULL DAY ===== -->
+                    <article class="pkg-card featured">
+                        <span class="featured-ribbon">الأكثر طلباً لحفلات الزفاف</span>
+
+                        <div class="pkg-top">
+                            <div>
+                                <span class="pkg-tag pkg-tag-solid">FULL DAY</span>
+                                <h3 class="pkg-name">باقة اليوم الكامل</h3>
+                                <p class="pkg-subtitle">تغطية شاملة من لحظة التحضيرات حتى نهاية الفرح</p>
+                            </div>
                         </div>
-                    </div>
 
-                    <!-- Dynamic Price & Deposit Box -->
-                    <div class="price-box">
+                        <div class="price-panel">
+                            <div class="price-row">
+                                <div>
+                                    <span id="fdPriceDisplay" class="price-value">10,000</span>
+                                    <span class="price-currency">L.E</span>
+                                </div>
+                                <span class="deposit-chip">
+                                    العربون (50%): <strong id="fdDepositDisplay">5,000</strong> ج.م
+                                </span>
+                            </div>
+
+                            <span class="option-label">اختر نوع الباقة:</span>
+                            <div class="segmented" role="group" aria-label="خيارات باقة اليوم الكامل">
+                                <button type="button" id="fdBtnNoPromo" class="seg-btn is-active" onclick="selectFullDayOption('no_promo')">
+                                    <span>بدون برومو</span>
+                                    <small id="fdBtnNoPromoPrice">10,000 L.E</small>
+                                </button>
+                                <button type="button" id="fdBtnPromo" class="seg-btn" onclick="selectFullDayOption('with_promo')">
+                                    <span>بالبرومو</span>
+                                    <small id="fdBtnPromoPrice">15,000 L.E</small>
+                                </button>
+                            </div>
+                        </div>
+
+                        <ul class="features-list">
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>تصوير طوال اليوم</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>نبدأ بتصوير الإكسسوارات والميكب والفستان والبدلة والـ First Look</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>تصوير السيشن عدد صور مفتوح</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>تصوير القاعة كاملة من الزفة لحد آخر الفرح</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>تسليم الصور على فلاشة</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>ألبوم فاخر مقاس <strong>30×45</strong></span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>تابلوه مطبوع مقاس <strong>40×50</strong></span>
+                            </li>
+                            <li id="fdPromoFeatureRow" class="promo-highlight">
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>مشمول: تصوير فيديو برومو احترافي لأجمل لحظات اليوم</span>
+                            </li>
+                        </ul>
+
+                        <a id="bookFullDayBtn" href="https://wa.me/201143049972" class="pkg-book-btn" onclick="event.preventDefault(); openBookingModal('fullday');">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            <span>احجز باقة اليوم الكامل</span>
+                        </a>
+                    </article>
+
+                    <!-- ===== PACKAGE 2: PHOTO SESSION ===== -->
+                    <article class="pkg-card">
+                        <div class="pkg-top">
+                            <div>
+                                <span class="pkg-tag pkg-tag-outline">PHOTO SESSION</span>
+                                <h3 class="pkg-name">باقة جلسة التصوير (السيشن)</h3>
+                                <p class="pkg-subtitle">جلسة تصوير احترافية مع اختيار مقاس الألبوم المفضّل</p>
+                            </div>
+                        </div>
+
+                        <div class="price-panel">
+                            <div class="price-row">
+                                <div>
+                                    <span id="psPriceDisplay" class="price-value">4,500</span>
+                                    <span class="price-currency">L.E</span>
+                                </div>
+                                <span class="deposit-chip">
+                                    العربون (50%): <strong id="psDepositDisplay">2,250</strong> ج.م
+                                </span>
+                            </div>
+
+                            <span class="option-label">اختر مقاس الألبوم:</span>
+                            <div class="segmented cols-3" role="group" aria-label="مقاسات ألبوم جلسة التصوير">
+                                <button type="button" id="psBtn45" class="seg-btn is-active" onclick="selectSessionAlbum('30x45')">
+                                    <span>30×45</span>
+                                    <small id="psBtn45Price">4,500 L.E</small>
+                                </button>
+                                <button type="button" id="psBtn60" class="seg-btn" onclick="selectSessionAlbum('30x60')">
+                                    <span>30×60</span>
+                                    <small id="psBtn60Price">5,000 L.E</small>
+                                </button>
+                                <button type="button" id="psBtn80" class="seg-btn" onclick="selectSessionAlbum('30x80')">
+                                    <span>30×80</span>
+                                    <small id="psBtn80Price">6,000 L.E</small>
+                                </button>
+                            </div>
+
+                            <!-- Interactive Album Size Scale Visualizer -->
+                            <div class="album-preview-box">
+                                <div class="album-info">
+                                    <div class="album-info-top">
+                                        <span id="albumBadgeSize" class="album-badge">ألبوم 30×45</span>
+                                        <strong id="albumTierLabel" style="font-size: 13px;">الحجم الكلاسيكي</strong>
+                                    </div>
+                                    <p id="albumTierDesc" class="album-sub-text">مقاس أنيق ومثالي لحفظ أجمل لقطات السيشن</p>
+                                </div>
+                                <div class="album-visual-wrap" aria-hidden="true">
+                                    <div id="albumBookVisual" class="album-book" style="width: 68px;">30×45</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ul class="features-list">
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>تصوير السيشن بالكامل بإشراف فني وتوجيه للأوضاع</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>عدد صور مفتوح بدون حد أقصى</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>مدة التصوير: <strong>ساعة ونصف</strong></span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>ايديت (تعديل ألوان وجودة) لكل الصور</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>فلاشة عليها جميع الصور بجودة عالية</span>
+                            </li>
+                            <li>
+                                <span class="check-circle" aria-hidden="true">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </span>
+                                <span>ألبوم مطبوع فاخر بالمقاس المختار (<strong id="psSelectedAlbumInline">30×45</strong>)</span>
+                            </li>
+                        </ul>
+
+                        <a id="bookSessionBtn" href="https://wa.me/201143049972" class="pkg-book-btn" onclick="event.preventDefault(); openBookingModal('session');">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            <span>احجز باقة السيشن</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SHOOTING JOURNEY ==================== -->
+        <section id="journey" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-en">EXPERIENCE</p>
+                    <h2 class="section-title">رحلة التصوير معنا</h2>
+                    <p class="section-sub">خطوات واضحة ومنظمة لضمان راحة بالك في أهم أيام حياتك</p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-num">01</div>
                         <div>
-                            <span class="price-caption">السعر الإجمالي للباقة</span>
-                            <div class="price-value-row">
-                                <span id="sessionActivePrice" class="price-amount">4,500</span>
-                                <span class="price-currency">ج.م (L.E)</span>
-                            </div>
-                        </div>
-                        <div class="deposit-pill">
-                            <span class="price-caption">عربون الحجز (50%)</span>
-                            <span id="sessionDeposit" class="deposit-val">2,250 ج.م</span>
+                            <h3 class="step-title">تأكيد الموعد</h3>
+                            <p class="step-desc">اختيار الباقة المناسبة وتأكيد الحجز عبر واتساب بدفع 50% من قيمة الباقة لحجز يومك حصرياً.</p>
                         </div>
                     </div>
-
-                    <!-- Visual Album Size Comparator -->
-                    <div class="album-preview-box">
-                        <div class="album-preview-head">
-                            <span style="font-weight:700; color:var(--text-secondary);">معاينة نسبة حجم الألبوم المختار:</span>
-                            <span id="albumBadgeLabel" class="album-badge">مقاس كلاسيكي 30×45 سم</span>
-                        </div>
-                        <div class="album-stage">
-                            <div id="albumVisualBox" class="album-mockup size-45">
-                                <div class="album-spine"></div>
-                                <span id="albumVisualDim" class="album-dim-text">30 × 45</span>
-                                <span class="album-sub-text">PHOTOBOOK</span>
-                            </div>
+                    <div class="step-card">
+                        <div class="step-num">02</div>
+                        <div>
+                            <h3 class="step-title">يوم التصوير</h3>
+                            <p class="step-desc">تغطية احترافية بتوجيه مريح وعفوي لالتقاط كل تفاصيل الفرح والإكسسوارات والـ First Look والسيشن.</p>
                         </div>
                     </div>
-
-                    <!-- Features Checklist -->
-                    <ul class="features-list">
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span><strong>تصوير السيشن</strong> بإخراج فني وتوجيه كامل للوضعيات.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span><strong>عدد صور مفتوح</strong> بدون حد أقصى طوال الجلسة.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span>مدة الجلسة: <strong>ساعة ونص تصوير</strong>.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span><strong>ايديت لكل الصور</strong> معالجة ألوان وإضاءة احترافية.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span><strong>فلاشة عليها الصور</strong> جاهزة للعرض والمشاركة.</span>
-                        </li>
-                        <li class="feature-item">
-                            <span class="check-circle"><svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span>
-                            <span>ألبوم مطبوع فاخر مقاس <strong id="sessionSelectedAlbumText">30×45</strong>.</span>
-                        </li>
-                    </ul>
-
-                    <a id="bookSessionLink" href="https://wa.me/201143049972?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Mohamed%20Ayman%20Photography%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B4%D9%86%20(Photo%20Session)"
-                        onclick="event.preventDefault(); bookSelectedSession();" class="card-cta-outline no-print">
-                        <span>احجز باقة السيشن الآن</span>
-                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-                    </a>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== COVERAGE JOURNEY ==================== -->
-    <section id="journey" class="section-block">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow">THE EXPERIENCE</span>
-                <h2 class="section-title">كيف نُوثّق تفاصيل يومك؟</h2>
-            </div>
-
-            <div class="journey-grid">
-                <div class="step-card">
-                    <div class="step-top">
-                        <span class="step-num">01</span>
-                        <span class="step-icon">✦</span>
+                    <div class="step-card">
+                        <div class="step-num">03</div>
+                        <div>
+                            <h3 class="step-title">المعالجة والتسليم</h3>
+                            <p class="step-desc">تعديل احترافي للصور، وطباعة الألبوم والتابلوه بأعلى خامات الطباعة، وتسليم جميع الصور على فلاشة.</p>
+                        </div>
                     </div>
-                    <h3 class="step-title">التحضيرات والتفاصيل</h3>
-                    <p class="step-desc">تصوير الإكسسوارات، الميكب، الفستان والبدلة بأسلوب فني راقٍ.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-top">
-                        <span class="step-num">02</span>
-                        <span class="step-icon">♥</span>
-                    </div>
-                    <h3 class="step-title">لحظة الـ First Look</h3>
-                    <p class="step-desc">توثيق مشاعر اللقاء الأول العفوية بين العريس والعروسة.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-top">
-                        <span class="step-num">03</span>
-                        <span class="step-icon">◎</span>
-                    </div>
-                    <h3 class="step-title">جلسة السيشن</h3>
-                    <p class="step-desc">لقطات سينمائية وعدد صور مفتوح بإضاءة وتكوينات مميزة.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-top">
-                        <span class="step-num">04</span>
-                        <span class="step-icon">★</span>
-                    </div>
-                    <h3 class="step-title">الزفة والقاعة</h3>
-                    <p class="step-desc">تغطية حية وكاملة للأهل والأصدقاء من الزفة حتى آخر الفرح.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-top">
-                        <span class="step-num">05</span>
-                        <span class="step-icon">◈</span>
-                    </div>
-                    <h3 class="step-title">التعديل والتسليم</h3>
-                    <p class="step-desc">تسليم الصور على فلاشة مع الألبوم المطبوع والتابلوه بأعلى جودة.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ==================== SIDE-BY-SIDE COMPARISON TABLE ==================== -->
-    <section id="comparison" class="section-block">
-        <div class="container">
-            <div class="table-card">
-                <div class="table-card-head">
-                    <div>
-                        <h2 style="margin:0; font-size:20px; font-weight:800;">مقارنة سريعة بين الباقتين</h2>
-                        <p style="margin:4px 0 0; font-size:13px; color:var(--text-muted);">لمساعدتك على اتخاذ القرار الأنسب ليومك</p>
-                    </div>
-                    <span class="font-luxury" style="font-size:11px; font-weight:700; color:var(--text-muted);">QUICK COMPARE</span>
+        <!-- ==================== COMPARISON TABLE ==================== -->
+        <section id="comparison" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-en">COMPARISON</p>
+                    <h2 class="section-title">مقارنة سريعة بين الباقتين</h2>
                 </div>
 
                 <div class="table-wrap">
                     <table class="compare-table">
                         <thead>
                             <tr>
-                                <th>المميزات</th>
-                                <th class="col-center">باقة السيشن (Photo Session)</th>
-                                <th class="col-center col-featured-head">باقة اليوم الكامل (Full Day)</th>
+                                <th>البند / الميزة</th>
+                                <th>باقة اليوم الكامل (Full Day)</th>
+                                <th>باقة السيشن (Photo Session)</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td><strong>مدة التغطية</strong></td>
-                                <td class="col-center">ساعة ونص تصوير</td>
-                                <td class="col-center col-featured-cell">طوال اليوم (التحضير + السيشن + القاعة)</td>
+                                <td>مدة التغطية</td>
+                                <td>طوال اليوم (تحضيرات + سيشن + القاعة كاملة)</td>
+                                <td>ساعة ونصف تصوير</td>
                             </tr>
                             <tr>
-                                <td><strong>عدد الصور</strong></td>
-                                <td class="col-center">مفتوح</td>
-                                <td class="col-center col-featured-cell">مفتوح</td>
+                                <td>عدد الصور</td>
+                                <td>عدد صور مفتوح</td>
+                                <td>عدد صور مفتوح + ايديت لكل الصور</td>
                             </tr>
                             <tr>
-                                <td><strong>تصوير التحضيرات والـ First Look</strong></td>
-                                <td class="col-center" style="color:var(--text-muted);">—</td>
-                                <td class="col-center col-featured-cell">✓ متضمن</td>
+                                <td>تسليم الصور</td>
+                                <td>فلاشة عليها جميع الصور</td>
+                                <td>فلاشة عليها جميع الصور</td>
                             </tr>
                             <tr>
-                                <td><strong>تصوير القاعة من الزفة لآخر الفرح</strong></td>
-                                <td class="col-center" style="color:var(--text-muted);">—</td>
-                                <td class="col-center col-featured-cell">✓ متضمن</td>
+                                <td>الألبوم المطبوع</td>
+                                <td>ألبوم مقاس 30×45</td>
+                                <td>حسب الاختيار (30×45 / 30×60 / 30×80)</td>
                             </tr>
                             <tr>
-                                <td><strong>تسليم الصور على فلاشة</strong></td>
-                                <td class="col-center"><strong>✓ متضمن</strong></td>
-                                <td class="col-center col-featured-cell">✓ متضمن</td>
+                                <td>التابلوه والبرومو</td>
+                                <td>تابلوه 40×50 + خيار فيديو برومو</td>
+                                <td>غير مشمول</td>
                             </tr>
                             <tr>
-                                <td><strong>الألبوم المطبوع</strong></td>
-                                <td class="col-center">30×45 أو 30×60 أو 30×80</td>
-                                <td class="col-center col-featured-cell">30×45</td>
-                            </tr>
-                            <tr>
-                                <td><strong>تابلوه مطبوع 40×50</strong></td>
-                                <td class="col-center" style="color:var(--text-muted);">—</td>
-                                <td class="col-center col-featured-cell">✓ متضمن</td>
-                            </tr>
-                            <tr>
-                                <td><strong>خيار البرومو السينمائي</strong></td>
-                                <td class="col-center" style="color:var(--text-muted);">—</td>
-                                <td class="col-center col-featured-cell">متاح (+5,000 ج.م)</td>
-                            </tr>
-                            <tr>
-                                <td><strong>السعر</strong></td>
-                                <td id="compareSessionRange" class="col-center">4,500 – 6,000 ج.م</td>
-                                <td id="compareFullDayRange" class="col-center col-featured-head">10,000 – 15,000 ج.م</td>
+                                <td>الأسعار</td>
+                                <td id="cmpFullDayPrice">10,000 بدون برومو / 15,000 بالبرومو</td>
+                                <td id="cmpSessionPrice">4,500 / 5,000 / 6,000 L.E</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ==================== NOTES & BOOKING POLICY ==================== -->
-    <section id="notes" class="section-block">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow">NOTES</span>
-                <h2 class="section-title">ملاحظات وشروط الحجز</h2>
-            </div>
+        <!-- ==================== NOTES & BOOKING POLICY ==================== -->
+        <section id="notes" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-en">N O T E S</p>
+                    <h2 class="section-title">ملاحظات وشروط الحجز</h2>
+                </div>
 
-            <div class="notes-grid">
-                <div class="note-card">
-                    <div class="note-icon">
-                        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-                        </svg>
+                <div class="notes-grid">
+                    <div class="note-card">
+                        <div class="note-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="note-title">رسوم مكان التصوير (Location)</h3>
+                            <p class="note-text">الأسعار المعلنة في جميع الباقات <strong>غير شاملة رسوم دخول مكان التصوير</strong> (تذاكر اللوكيشن أو التصاريح إن وجدت).</p>
+                        </div>
                     </div>
-                    <div>
-                        <h3 class="note-title">رسوم مكان التصوير (Location)</h3>
-                        <p class="note-text">
-                            الأسعار الموضحة في جميع الباقات <strong>غير شاملة رسوم دخول المكان</strong> المختار للتصوير.
-                        </p>
+
+                    <div class="note-card">
+                        <div class="note-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                                <line x1="2" y1="10" x2="22" y2="10"></line>
+                            </svg>
+                        </div>
+                        <div style="flex: 1;">
+                            <h3 class="note-title">نظام الحجز والدفع</h3>
+                            <p class="note-text">الحجز يتم بدفع <strong>نصف المبلغ (50%)</strong> لتأكيد الموعد، وسداد الباقي يوم المناسبة.</p>
+                            <div class="payment-split-bar">
+                                <div class="split-now">50% عند الحجز</div>
+                                <div class="split-later">50% يوم المناسبة</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <div class="note-card">
-                    <div class="note-icon">
-                        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                <!-- Utility Buttons -->
+                <div class="utility-bar">
+                    <button type="button" class="btn-secondary" onclick="copyFullPriceList()">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                         </svg>
-                    </div>
-                    <div style="flex:1;">
-                        <h3 class="note-title">آلية تأكيد الحجز والدفع</h3>
-                        <p class="note-text">
-                            يتم تأكيد الحجز بدفع <strong>نصف المبلغ (50%)</strong>، وسداد الباقي يوم المناسبة.
-                        </p>
-                        <div class="payment-split">
-                            <div class="split-now">50% عند الحجز</div>
-                            <div class="split-later">50% يوم المناسبة</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== FOOTER & DIRECT CONTACT CHANNELS ==================== -->
-    <footer id="contact" class="site-footer">
-        <div class="container">
-            <p class="footer-quote">WE LOOK FORWARD TO WORKING WITH YOU!</p>
-            <p class="footer-hint">اضغط على أي وسيلة تواصل لفتح الصفحة مباشرة أو التحدث معنا عبر واتساب</p>
-
-            <div class="contact-grid">
-                <!-- WhatsApp Card -->
-                <div class="contact-card">
-                    <a id="footerWhatsappLink" href="https://wa.me/201143049972" target="_blank" rel="noopener noreferrer" class="contact-card-link">
-                        <div class="contact-icon">
-                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.87 11.87 0 005.76 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43zM12.08 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 01-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.9 7c0 5.45-4.44 9.88-9.91 9.88zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
-                        </div>
-                        <div class="contact-meta">
-                            <span class="contact-label">واتساب / اتصال ↗</span>
-                            <span id="footerPhoneText" dir="ltr" class="contact-val">0114 304 9972</span>
-                        </div>
-                    </a>
-                    <button type="button" onclick="copyPhoneNumber()" title="نسخ الرقم" class="copy-mini-btn no-print">
-                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+                        <span>نسخ قائمة الأسعار لواتساب</span>
+                    </button>
+                    <button type="button" class="btn-secondary" onclick="window.print()">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                            <rect x="6" y="14" width="12" height="8"></rect>
+                        </svg>
+                        <span>طباعة / حفظ PDF</span>
                     </button>
                 </div>
+            </div>
+        </section>
 
-                <!-- Facebook Card -->
-                <a id="footerFacebookLink" href="https://www.facebook.com/share/1N9AyonDdW/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="contact-card">
-                    <div class="contact-card-link">
-                        <div class="contact-icon">
-                            <svg width="19" height="19" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/></svg>
+        <!-- ==================== CONTACT CARDS ==================== -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-en">CONTACT US</p>
+                    <h2 class="section-title">تواصل معنا مباشرة</h2>
+                    <p class="section-sub">اضغط على أي وسيلة للتواصل الفوري أو متابعة أحدث أعمالنا</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- WhatsApp -->
+                    <a id="contactWaLink" href="https://wa.me/201143049972" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
                         </div>
                         <div class="contact-meta">
-                            <span class="contact-label">اضغط لفتح صفحة فيسبوك</span>
-                            <span class="contact-val">Mohamed Ayman Photography</span>
+                            <span class="contact-label">واتساب / اتصال مباشر</span>
+                            <span id="contactPhoneText" class="contact-value">0114 304 9972</span>
                         </div>
-                    </div>
-                    <span style="font-weight:800;">↗</span>
-                </a>
+                    </a>
 
-                <!-- Instagram Card -->
-                <a id="footerInstagramLink" href="https://www.instagram.com/mohamedphotography" target="_blank" rel="noopener noreferrer" class="contact-card">
-                    <div class="contact-card-link">
-                        <div class="contact-icon">
-                            <svg width="19" height="19" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <!-- Facebook -->
+                    <a id="contactFbLink" href="https://www.facebook.com/share/1N9AyonDdW/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.55c0-.93.26-1.56 1.59-1.56h1.7V3.13c-.3-.04-1.31-.13-2.49-.13-2.46 0-4.15 1.5-4.15 4.26v2.34H7.35v3.2h2.8V21h3.35z"/>
+                            </svg>
                         </div>
                         <div class="contact-meta">
-                            <span class="contact-label">اضغط لفتح حساب إنستغرام</span>
-                            <span dir="ltr" class="contact-val">@mohamedphotography</span>
+                            <span class="contact-label">صفحة فيسبوك</span>
+                            <span class="contact-value">Mohamed Ayman Photography</span>
                         </div>
-                    </div>
-                    <span style="font-weight:800;">↗</span>
-                </a>
-            </div>
+                    </a>
 
-            <div class="copyright">
-                © <span id="currentYear">2026</span> Mohamed Ayman Photography — جميع الحقوق محفوظة.
+                    <!-- Instagram -->
+                    <a id="contactIgLink" href="https://www.instagram.com/mohamedphotography" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </div>
+                        <div class="contact-meta">
+                            <span class="contact-label">حساب إنستغرام</span>
+                            <span id="contactIgText" class="contact-value">@mohamedphotography</span>
+                        </div>
+                    </a>
+                </div>
             </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-tagline">WE LOOK FORWARD TO WORKING WITH YOU!</p>
+            <p class="footer-copy">© <span id="currentYear">2026</span> Mohamed Ayman Photography — جميع الحقوق محفوظة</p>
         </div>
     </footer>
 
-    <!-- ==================== MOBILE STICKY BOTTOM ACTION BAR ==================== -->
-    <div class="mobile-sticky-bar no-print">
-        <a id="stickyWhatsappBtn" href="https://wa.me/201143049972" onclick="event.preventDefault(); openBookingModal();" class="sticky-wa-btn">
-            احجز باقتك عبر واتساب
-        </a>
-        <button type="button" onclick="copyAllPackagesText()" class="sticky-copy-btn">
-            نسخ القائمة
-        </button>
-    </div>
-
-    <!-- ==================== BOOKING & QUOTE GENERATOR MODAL ==================== -->
-    <div id="bookingModal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
-        <div class="modal-panel">
-            <button type="button" onclick="closeBookingModal()" aria-label="إغلاق" class="modal-close">✕</button>
-
-            <div>
-                <span class="section-eyebrow" style="text-align:right; margin-bottom:2px;">RESERVATION REQUEST</span>
-                <h3 id="bookingModalTitle" style="margin:0; font-size:22px; font-weight:800;">تجهيز طلب الحجز</h3>
-                <p style="margin:4px 0 0; font-size:13px; color:var(--text-muted);">اختر الباقة وأدخل بياناتك لإرسال طلب حجز منسق ومباشر عبر واتساب.</p>
+    <!-- ==================== BOOKING MODAL ==================== -->
+    <div id="bookingModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h3 id="bookingModalTitle" class="modal-title">تجهيز طلب الحجز عبر واتساب</h3>
+                <button type="button" class="modal-close" onclick="closeBookingModal()" aria-label="إغلاق">×</button>
             </div>
 
-            <form id="bookingForm" class="form-stack" onsubmit="handleWhatsAppBooking(event)">
-                <div>
-                    <label for="modalPackageSelect" class="field-label">الباقة المطلوبة</label>
-                    <select id="modalPackageSelect" onchange="updateBookingSummary()" class="field-input"></select>
-                </div>
-
-                <div class="form-grid-2">
-                    <div>
-                        <label for="clientName" class="field-label">الاسم</label>
-                        <input id="clientName" type="text" required placeholder="مثال: أحمد وسارة" class="field-input">
-                    </div>
-                    <div>
-                        <label for="eventType" class="field-label">نوع المناسبة</label>
-                        <select id="eventType" class="field-input">
-                            <option value="حفل زفاف">حفل زفاف</option>
-                            <option value="خطوبة">خطوبة</option>
-                            <option value="كتب كتاب">كتب كتاب</option>
-                            <option value="جلسة تصوير (سيشن)">جلسة تصوير (سيشن)</option>
-                        </select>
-                    </div>
-                </div>
-
-                <div class="form-grid-2">
-                    <div>
-                        <label for="eventDate" class="field-label">تاريخ المناسبة</label>
-                        <input id="eventDate" type="date" class="field-input">
-                    </div>
-                    <div>
-                        <label for="eventLocation" class="field-label">مكان التصوير / القاعة (اختياري)</label>
-                        <input id="eventLocation" type="text" placeholder="اسم القاعة أو اللوكيشن" class="field-input">
-                    </div>
-                </div>
-
-                <div class="quote-summary-box">
-                    <div class="quote-row">
-                        <span>إجمالي الباقة المختارة:</span>
-                        <strong id="summaryTotalPrice" style="font-size:16px;">10,000 ج.م</strong>
-                    </div>
-                    <div class="quote-row">
-                        <span>مقدم الحجز (50% لتأكيد الموعد):</span>
-                        <strong id="summaryDepositPrice">5,000 ج.م</strong>
-                    </div>
-                    <div class="quote-row divider">
-                        <span>المتبقي يوم المناسبة:</span>
-                        <strong id="summaryRemainingPrice">5,000 ج.م</strong>
-                    </div>
-                </div>
-
-                <div class="modal-btn-row">
-                    <button type="submit" class="card-cta-solid" style="font-size:14px;">إرسال الحجز عبر واتساب</button>
-                    <button type="button" onclick="copyBookingSummary()" class="card-cta-outline" style="width:auto; font-size:14px; padding:12px 18px;">نسخ الملخص</button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- ==================== PHOTOGRAPHER QUICK EDITOR MODAL ==================== -->
-    <div id="adminModal" class="modal-backdrop no-print" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
-        <div class="modal-panel">
-            <button type="button" onclick="closeAdminModal()" aria-label="إغلاق" class="modal-close">✕</button>
-
-            <div>
-                <span class="section-eyebrow" style="text-align:right; margin-bottom:2px;">PHOTOGRAPHER STUDIO</span>
-                <h3 id="adminModalTitle" style="margin:0; font-size:20px; font-weight:800;">تعديل الأسعار وروابط الصفحات</h3>
-                <p style="margin:4px 0 0; font-size:12.5px; color:var(--text-muted);">حدّث الأسعار أو روابط فيسبوك وإنستغرام وسيتم حفظها تلقائياً.</p>
+            <div class="form-group">
+                <label for="bkPackageSelect" class="form-label">الباقة المختارة</label>
+                <select id="bkPackageSelect" class="form-control" onchange="updateBookingSummary()">
+                    <option value="fd_no_promo">باقة اليوم الكامل — بدون برومو</option>
+                    <option value="fd_with_promo">باقة اليوم الكامل — بالبرومو</option>
+                    <option value="ps_30x45">باقة السيشن — ألبوم 30×45</option>
+                    <option value="ps_30x60">باقة السيشن — ألبوم 30×60</option>
+                    <option value="ps_30x80">باقة السيشن — ألبوم 30×80</option>
+                </select>
             </div>
 
-            <form id="adminForm" class="form-stack" onsubmit="saveAdminSettings(event)">
-                <div class="form-grid-2">
-                    <div>
-                        <label class="field-label">Full Day (بدون برومو)</label>
-                        <input id="editFullDayNoPromo" type="number" min="0" required class="field-input">
-                    </div>
-                    <div>
-                        <label class="field-label">Full Day (بالبرومو)</label>
-                        <input id="editFullDayWithPromo" type="number" min="0" required class="field-input">
-                    </div>
+            <div class="form-grid-2">
+                <div class="form-group">
+                    <label for="bkClientName" class="form-label">الاسم</label>
+                    <input id="bkClientName" type="text" class="form-control" placeholder="اكتب اسمك هنا">
                 </div>
+                <div class="form-group">
+                    <label for="bkEventDate" class="form-label">تاريخ المناسبة</label>
+                    <input id="bkEventDate" type="date" class="form-control">
+                </div>
+            </div>
 
-                <div class="form-grid-3">
-                    <div>
-                        <label class="field-label">سيشن 30×45</label>
-                        <input id="editSession45" type="number" min="0" required class="field-input">
-                    </div>
-                    <div>
-                        <label class="field-label">سيشن 30×60</label>
-                        <input id="editSession60" type="number" min="0" required class="field-input">
-                    </div>
-                    <div>
-                        <label class="field-label">سيشن 30×80</label>
-                        <input id="editSession80" type="number" min="0" required class="field-input">
-                    </div>
-                </div>
+            <div class="form-group">
+                <label for="bkLocation" class="form-label">مكان التصوير / القاعة (اختياري)</label>
+                <input id="bkLocation" type="text" class="form-control" placeholder="مثال: اسم القاعة أو اللوكيشن">
+            </div>
 
-                <div>
-                    <label class="field-label">رقم الواتساب</label>
-                    <input id="editPhone" type="text" required dir="ltr" class="field-input">
+            <div class="summary-box">
+                <div class="summary-line">
+                    <span>الباقة:</span>
+                    <strong id="bkSummaryName">—</strong>
                 </div>
+                <div class="summary-line">
+                    <span>عربون تأكيد الحجز (50%):</span>
+                    <strong id="bkSummaryDeposit">0 ج.م</strong>
+                </div>
+                <div class="summary-line">
+                    <span>المتبقي يوم المناسبة (50%):</span>
+                    <strong id="bkSummaryRemaining">0 ج.م</strong>
+                </div>
+                <div class="summary-line">
+                    <span>الإجمالي:</span>
+                    <strong id="bkSummaryTotal">0 L.E</strong>
+                </div>
+            </div>
 
-                <div>
-                    <label class="field-label">رابط صفحة فيسبوك المباشر</label>
-                    <input id="editFacebookUrl" type="url" required dir="ltr" class="field-input">
-                </div>
-
-                <div>
-                    <label class="field-label">رابط حساب إنستغرام المباشر</label>
-                    <input id="editInstagramUrl" type="url" required dir="ltr" class="field-input">
-                </div>
-
-                <div class="modal-btn-row">
-                    <button type="submit" class="card-cta-solid" style="font-size:14px;">حفظ التعديلات</button>
-                    <button type="button" onclick="resetDefaultSettings()" class="card-cta-outline" style="width:auto; font-size:13.5px; padding:12px 16px;">استعادة الافتراضي</button>
-                </div>
-            </form>
+            <div class="modal-actions">
+                <button type="button" class="btn-primary" onclick="sendBookingToWhatsApp()">
+                    <span>إرسال الحجز عبر واتساب</span>
+                </button>
+                <button type="button" class="btn-secondary" onclick="copyBookingSummary()">
+                    <span>نسخ تفاصيل الحجز</span>
+                </button>
+            </div>
         </div>
     </div>
 
-    <!-- ==================== CUSTOM TOAST NOTIFICATION ==================== -->
-    <div id="toastNotification" class="toast-wrap no-print">
-        <div class="toast-box">
-            <span>✓</span>
-            <span id="toastMessage">تم النسخ بنجاح</span>
+    <!-- ==================== ADMIN SETTINGS MODAL ==================== -->
+    <div id="adminModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h3 id="adminModalTitle" class="modal-title">إعدادات المصور وتعديل الأسعار</h3>
+                <button type="button" class="modal-close" onclick="closeAdminModal()" aria-label="إغلاق">×</button>
+            </div>
+
+            <div class="form-grid-2">
+                <div class="form-group">
+                    <label for="cfgFdNoPromo" class="form-label">يوم كامل (بدون برومو)</label>
+                    <input id="cfgFdNoPromo" type="number" class="form-control" min="0" step="100">
+                </div>
+                <div class="form-group">
+                    <label for="cfgFdWithPromo" class="form-label">يوم كامل (بالبرومو)</label>
+                    <input id="cfgFdWithPromo" type="number" class="form-control" min="0" step="100">
+                </div>
+            </div>
+
+            <div class="form-grid-2">
+                <div class="form-group">
+                    <label for="cfgPs45" class="form-label">سيشن ألبوم 30×45</label>
+                    <input id="cfgPs45" type="number" class="form-control" min="0" step="100">
+                </div>
+                <div class="form-group">
+                    <label for="cfgPs60" class="form-label">سيشن ألبوم 30×60</label>
+                    <input id="cfgPs60" type="number" class="form-control" min="0" step="100">
+                </div>
+            </div>
+
+            <div class="form-grid-2">
+                <div class="form-group">
+                    <label for="cfgPs80" class="form-label">سيشن ألبوم 30×80</label>
+                    <input id="cfgPs80" type="number" class="form-control" min="0" step="100">
+                </div>
+                <div class="form-group">
+                    <label for="cfgPhone" class="form-label">رقم الواتساب</label>
+                    <input id="cfgPhone" type="text" class="form-control" dir="ltr">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="cfgFbUrl" class="form-label">رابط صفحة فيسبوك</label>
+                <input id="cfgFbUrl" type="url" class="form-control" dir="ltr">
+            </div>
+
+            <div class="form-group">
+                <label for="cfgIgUrl" class="form-label">رابط حساب إنستغرام</label>
+                <input id="cfgIgUrl" type="url" class="form-control" dir="ltr">
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="btn-primary" onclick="saveAdminSettings()">حفظ التعديلات</button>
+                <button type="button" class="btn-secondary" onclick="resetDefaultSettings()">استعادة الافتراضي</button>
+            </div>
         </div>
     </div>
 
-    <!-- ==================== APPLICATION LOGIC ==================== -->
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toastEl" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- ==================== SELF-CONTAINED JAVASCRIPT ==================== -->
     <script>
-        /**
-         * Official Default Configuration for Mohamed Ayman Photography
-         */
+        /* Default Configuration — Matches Official Poster & User Social Links */
         const DEFAULT_CONFIG = {
-            fullDayNoPromo: 10000,
-            fullDayWithPromo: 15000,
-            session45: 4500,
-            session60: 5000,
-            session80: 6000,
+            fdNoPromo: 10000,
+            fdWithPromo: 15000,
+            ps45: 4500,
+            ps60: 5000,
+            ps80: 6000,
             phoneDisplay: '0114 304 9972',
-            facebookUrl: 'https://www.facebook.com/share/1N9AyonDdW/?mibextid=wwXIfr',
-            instagramUrl: 'https://www.instagram.com/mohamedphotography'
+            fbUrl: 'https://www.facebook.com/share/1N9AyonDdW/?mibextid=wwXIfr',
+            igUrl: 'https://www.instagram.com/mohamedphotography',
+            igHandle: '@mohamedphotography'
         };
 
-        let appConfig = { ...DEFAULT_CONFIG };
-        let selectedFullDayKey = 'no_promo';
-        let selectedSessionKey = '30x45';
+        const ALBUM_META = {
+            '30x45': {
+                label: 'الحجم الكلاسيكي',
+                desc: 'مقاس أنيق ومثالي لحفظ أجمل لقطات السيشن',
+                widthPx: 68
+            },
+            '30x60': {
+                label: 'الحجم البانورامي المتوسط',
+                desc: 'مساحة عرض أوسع لإبراز تفاصيل اللقطات الواسعة',
+                widthPx: 92
+            },
+            '30x80': {
+                label: 'الحجم الفاخر الكبير (VIP)',
+                desc: 'أكبر مقاس بانورامي فخم لعرض صورك بأعلى حضور بصري',
+                widthPx: 116
+            }
+        };
+
+        let appConfig = Object.assign({}, DEFAULT_CONFIG);
+        let selectedFullDay = 'no_promo'; // 'no_promo' | 'with_promo'
+        let selectedAlbum = '30x45';      // '30x45' | '30x60' | '30x80'
         let toastTimer = null;
 
-        /**
-         * Safely load photographer settings from localStorage
-         */
+        /* Format numbers cleanly with thousand separators */
+        function formatNumber(num) {
+            const n = Number(num) || 0;
+            return n.toLocaleString('en-US');
+        }
+
+        /* Normalize Egyptian phone number to wa.me international format */
+        function getWhatsAppNumber(rawPhone) {
+            const digits = String(rawPhone || '').replace(/\D/g, '');
+            if (!digits) return '201143049972';
+            if (digits.startsWith('20')) return digits;
+            if (digits.startsWith('0')) return '2' + digits;
+            return digits;
+        }
+
+        /* Show non-blocking Toast notification */
+        function showToast(message) {
+            const toast = document.getElementById('toastEl');
+            if (!toast) return;
+            toast.textContent = message;
+            toast.classList.add('is-visible');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('is-visible');
+            }, 2600);
+        }
+
+        /* Safe Clipboard Copy using execCommand fallback (works inside iFrames & mobile browsers) */
+        function copyTextSafe(text, successMsg) {
+            try {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.top = '-9999px';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.focus();
+                ta.select();
+                ta.setSelectionRange(0, ta.value.length);
+                const copied = document.execCommand('copy');
+                document.body.removeChild(ta);
+                if (copied) {
+                    showToast(successMsg || 'تم النسخ بنجاح');
+                    return;
+                }
+            } catch (err) {
+                /* Fall through to navigator.clipboard if available */
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text)
+                    .then(() => showToast(successMsg || 'تم النسخ بنجاح'))
+                    .catch(() => showToast('تعذّر النسخ تلقائياً، يمكنك النسخ يدوياً'));
+            } else {
+                showToast('تعذّر النسخ تلقائياً، يمكنك النسخ يدوياً');
+            }
+        }
+
+        /* Load saved photographer config safely */
         function loadSavedConfig() {
             try {
-                const raw = localStorage.getItem('ma_photography_config_v4');
-                if (raw) {
-                    appConfig = { ...DEFAULT_CONFIG, ...JSON.parse(raw) };
+                const saved = localStorage.getItem('ma_pricing_config_v4');
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    appConfig = Object.assign({}, DEFAULT_CONFIG, parsed);
                 }
             } catch (err) {
-                appConfig = { ...DEFAULT_CONFIG };
+                appConfig = Object.assign({}, DEFAULT_CONFIG);
             }
         }
 
-        function formatNumber(num) {
-            return Number(num || 0).toLocaleString('en-US');
-        }
-
-        function normalizeExternalUrl(url, fallback) {
-            const clean = String(url || '').trim();
-            if (!clean) return fallback;
-            return /^https?:\/\//i.test(clean) ? clean : 'https://' + clean;
-        }
-
-        function getWhatsAppDigits(displayPhone) {
-            const digits = String(displayPhone || '').replace(/\D/g, '');
-            if (digits.startsWith('0')) return '20' + digits.substring(1);
-            return digits.startsWith('20') ? digits : '20' + digits;
-        }
-
-        /**
-         * Custom Toast Notification (Never uses alert)
-         */
-        function showToast(message) {
-            try {
-                const toast = document.getElementById('toastNotification');
-                const msgEl = document.getElementById('toastMessage');
-                if (!toast || !msgEl) return;
-                msgEl.textContent = message;
-                toast.classList.add('is-visible');
-                if (toastTimer) clearTimeout(toastTimer);
-                toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2800);
-            } catch (err) { /* ignore */ }
-        }
-
-        /**
-         * Universal Clipboard Helper (iOS, Android, Desktop, iFrame compatible)
-         */
-        function copyTextToClipboard(text, successMsg) {
-            try {
-                const textArea = document.createElement('textarea');
-                textArea.value = text;
-                textArea.setAttribute('readonly', '');
-                textArea.style.position = 'fixed';
-                textArea.style.top = '-9999px';
-                textArea.style.left = '-9999px';
-                document.body.appendChild(textArea);
-                textArea.focus();
-                textArea.select();
-                textArea.setSelectionRange(0, 99999);
-                const ok = document.execCommand('copy');
-                document.body.removeChild(textArea);
-                showToast(ok ? (successMsg || 'تم النسخ بنجاح') : 'يرجى النسخ يدوياً');
-            } catch (err) {
-                showToast('تعذر النسخ التلقائي');
-            }
-        }
-
-        /**
-         * Toggle Full Day Option (Without Promo / With Promo)
-         */
-        function selectFullDayOption(optionKey) {
-            selectedFullDayKey = optionKey;
-            const noPromoBtn = document.getElementById('fullDayNoPromoBtn');
-            const withPromoBtn = document.getElementById('fullDayWithPromoBtn');
-            const priceEl = document.getElementById('fullDayActivePrice');
-            const depositEl = document.getElementById('fullDayDeposit');
-            const promoRow = document.getElementById('promoFeatureItem');
-
-            if (optionKey === 'no_promo') {
-                noPromoBtn.classList.add('is-active');
-                withPromoBtn.classList.remove('is-active');
-                priceEl.textContent = formatNumber(appConfig.fullDayNoPromo);
-                depositEl.textContent = `${formatNumber(appConfig.fullDayNoPromo / 2)} ج.م`;
-                promoRow.classList.remove('is-visible');
-            } else {
-                withPromoBtn.classList.add('is-active');
-                noPromoBtn.classList.remove('is-active');
-                priceEl.textContent = formatNumber(appConfig.fullDayWithPromo);
-                depositEl.textContent = `${formatNumber(appConfig.fullDayWithPromo / 2)} ج.م`;
-                promoRow.classList.add('is-visible');
-            }
-        }
-
-        /**
-         * Toggle Photo Session Album Size Tier & Visual Album Preview
-         */
-        function selectSessionTier(tierKey) {
-            selectedSessionKey = tierKey;
-            const tiers = {
-                '30x45': {
-                    btn: document.getElementById('sessionTier45Btn'),
-                    price: appConfig.session45,
-                    sizeClass: 'size-45',
-                    dimLabel: '30 × 45',
-                    badge: 'مقاس كلاسيكي 30×45 سم'
-                },
-                '30x60': {
-                    btn: document.getElementById('sessionTier60Btn'),
-                    price: appConfig.session60,
-                    sizeClass: 'size-60',
-                    dimLabel: '30 × 60',
-                    badge: 'مقاس واسع 30×60 سم'
-                },
-                '30x80': {
-                    btn: document.getElementById('sessionTier80Btn'),
-                    price: appConfig.session80,
-                    sizeClass: 'size-80',
-                    dimLabel: '30 × 80',
-                    badge: 'مقاس بانورامي فاخر 30×80 سم'
-                }
-            };
-
-            Object.keys(tiers).forEach(key => {
-                if (tiers[key].btn) {
-                    tiers[key].btn.classList.toggle('is-active', key === tierKey);
-                }
-            });
-
-            const current = tiers[tierKey];
-            document.getElementById('sessionActivePrice').textContent = formatNumber(current.price);
-            document.getElementById('sessionDeposit').textContent = `${formatNumber(current.price / 2)} ج.م`;
-            document.getElementById('albumBadgeLabel').textContent = current.badge;
-            document.getElementById('albumVisualDim').textContent = current.dimLabel;
-            document.getElementById('sessionSelectedAlbumText').textContent = tierKey.replace('x', '×');
-
-            const visualBox = document.getElementById('albumVisualBox');
-            visualBox.classList.remove('size-45', 'size-60', 'size-80');
-            visualBox.classList.add(current.sizeClass);
-        }
-
-        function getAllPackageOptions() {
-            return [
-                { id: 'full_day_no_promo', label: 'باقة اليوم الكامل (Full Day) - بدون برومو', price: appConfig.fullDayNoPromo },
-                { id: 'full_day_with_promo', label: 'باقة اليوم الكامل (Full Day) - بالبرومو السينمائي', price: appConfig.fullDayWithPromo },
-                { id: 'session_30x45', label: 'باقة السيشن (Photo Session) - ألبوم 30×45', price: appConfig.session45 },
-                { id: 'session_30x60', label: 'باقة السيشن (Photo Session) - ألبوم 30×60', price: appConfig.session60 },
-                { id: 'session_30x80', label: 'باقة السيشن (Photo Session) - ألبوم 30×80', price: appConfig.session80 }
-            ];
-        }
-
-        /**
-         * Sync UI Text, Prices, and All Direct Social/WhatsApp Links
-         */
+        /* Render all prices, deposits, links, and comparison table */
         function renderAllPricesAndInfo() {
-            document.getElementById('fullDayNoPromoBtnPrice').textContent = `${formatNumber(appConfig.fullDayNoPromo)} L.E`;
-            document.getElementById('fullDayWithPromoBtnPrice').textContent = `${formatNumber(appConfig.fullDayWithPromo)} L.E`;
-            document.getElementById('sessionTier45Price').textContent = `${formatNumber(appConfig.session45)} L.E`;
-            document.getElementById('sessionTier60Price').textContent = `${formatNumber(appConfig.session60)} L.E`;
-            document.getElementById('sessionTier80Price').textContent = `${formatNumber(appConfig.session80)} L.E`;
+            // Update Full Day buttons & main price
+            document.getElementById('fdBtnNoPromoPrice').textContent = formatNumber(appConfig.fdNoPromo) + ' L.E';
+            document.getElementById('fdBtnPromoPrice').textContent = formatNumber(appConfig.fdWithPromo) + ' L.E';
+            updateFullDayDisplay();
 
-            const minSession = Math.min(appConfig.session45, appConfig.session60, appConfig.session80);
-            const maxSession = Math.max(appConfig.session45, appConfig.session60, appConfig.session80);
-            document.getElementById('compareSessionRange').textContent = `${formatNumber(minSession)} – ${formatNumber(maxSession)} ج.م`;
-            document.getElementById('compareFullDayRange').textContent = `${formatNumber(appConfig.fullDayNoPromo)} – ${formatNumber(appConfig.fullDayWithPromo)} ج.م`;
+            // Update Session buttons & main price
+            document.getElementById('psBtn45Price').textContent = formatNumber(appConfig.ps45) + ' L.E';
+            document.getElementById('psBtn60Price').textContent = formatNumber(appConfig.ps60) + ' L.E';
+            document.getElementById('psBtn80Price').textContent = formatNumber(appConfig.ps80) + ' L.E';
+            updateSessionDisplay();
 
-            const waHref = `https://wa.me/${getWhatsAppDigits(appConfig.phoneDisplay)}`;
-            const fbHref = normalizeExternalUrl(appConfig.facebookUrl, DEFAULT_CONFIG.facebookUrl);
-            const igHref = normalizeExternalUrl(appConfig.instagramUrl, DEFAULT_CONFIG.instagramUrl);
+            // Update Comparison Table
+            document.getElementById('cmpFullDayPrice').textContent =
+                formatNumber(appConfig.fdNoPromo) + ' بدون برومو / ' + formatNumber(appConfig.fdWithPromo) + ' بالبرومو';
+            document.getElementById('cmpSessionPrice').textContent =
+                formatNumber(appConfig.ps45) + ' / ' + formatNumber(appConfig.ps60) + ' / ' + formatNumber(appConfig.ps80) + ' L.E';
 
-            document.getElementById('footerPhoneText').textContent = appConfig.phoneDisplay;
-            ['footerWhatsappLink', 'heroWhatsappLink', 'headerBookBtn', 'stickyWhatsappBtn'].forEach(id => {
+            // Update Contact & Social Links
+            const waUrl = 'https://wa.me/' + getWhatsAppNumber(appConfig.phoneDisplay);
+            const fbUrl = appConfig.fbUrl || DEFAULT_CONFIG.fbUrl;
+            const igUrl = appConfig.igUrl || DEFAULT_CONFIG.igUrl;
+
+            ['contactWaLink', 'heroWaQuick', 'bookFullDayBtn', 'bookSessionBtn'].forEach(id => {
                 const el = document.getElementById(id);
-                if (el) el.href = waHref;
+                if (el) el.href = waUrl;
             });
 
-            ['headerFacebookLink', 'heroFacebookLink', 'footerFacebookLink'].forEach(id => {
+            ['headerFbLink', 'heroFbPill', 'contactFbLink'].forEach(id => {
                 const el = document.getElementById(id);
-                if (el) el.href = fbHref;
+                if (el) el.href = fbUrl;
             });
 
-            ['headerInstagramLink', 'heroInstagramLink', 'footerInstagramLink'].forEach(id => {
+            ['headerIgLink', 'heroIgPill', 'contactIgLink'].forEach(id => {
                 const el = document.getElementById(id);
-                if (el) el.href = igHref;
+                if (el) el.href = igUrl;
             });
 
-            selectFullDayOption(selectedFullDayKey);
-            selectSessionTier(selectedSessionKey);
+            const phoneTextEl = document.getElementById('contactPhoneText');
+            if (phoneTextEl) phoneTextEl.textContent = appConfig.phoneDisplay;
 
-            const selectEl = document.getElementById('modalPackageSelect');
-            const prevValue = selectEl.value;
-            selectEl.innerHTML = '';
-            getAllPackageOptions().forEach(opt => {
-                const optionEl = document.createElement('option');
-                optionEl.value = opt.id;
-                optionEl.textContent = `${opt.label} (${formatNumber(opt.price)} ج.م)`;
-                selectEl.appendChild(optionEl);
-            });
-            if (prevValue) selectEl.value = prevValue;
             updateBookingSummary();
         }
 
-        function bookSelectedFullDay() {
-            openBookingModal(selectedFullDayKey === 'no_promo' ? 'full_day_no_promo' : 'full_day_with_promo');
+        /* Select Full Day option */
+        function selectFullDayOption(mode) {
+            selectedFullDay = mode;
+            updateFullDayDisplay();
         }
 
-        function bookSelectedSession() {
-            openBookingModal(`session_${selectedSessionKey}`);
+        function updateFullDayDisplay() {
+            const isPromo = selectedFullDay === 'with_promo';
+            const price = isPromo ? appConfig.fdWithPromo : appConfig.fdNoPromo;
+            const deposit = Math.round(price / 2);
+
+            document.getElementById('fdPriceDisplay').textContent = formatNumber(price);
+            document.getElementById('fdDepositDisplay').textContent = formatNumber(deposit);
+
+            document.getElementById('fdBtnNoPromo').classList.toggle('is-active', !isPromo);
+            document.getElementById('fdBtnPromo').classList.toggle('is-active', isPromo);
+            document.getElementById('fdPromoFeatureRow').classList.toggle('is-visible', isPromo);
         }
 
-        function openBookingModal(preselectId) {
-            const modal = document.getElementById('bookingModal');
-            const selectEl = document.getElementById('modalPackageSelect');
-            if (preselectId) selectEl.value = preselectId;
+        /* Select Photo Session album size */
+        function selectSessionAlbum(sizeKey) {
+            selectedAlbum = sizeKey;
+            updateSessionDisplay();
+        }
+
+        function updateSessionDisplay() {
+            const priceMap = {
+                '30x45': appConfig.ps45,
+                '30x60': appConfig.ps60,
+                '30x80': appConfig.ps80
+            };
+            const price = priceMap[selectedAlbum] || appConfig.ps45;
+            const deposit = Math.round(price / 2);
+            const meta = ALBUM_META[selectedAlbum] || ALBUM_META['30x45'];
+            const displaySize = selectedAlbum.replace('x', '×');
+
+            document.getElementById('psPriceDisplay').textContent = formatNumber(price);
+            document.getElementById('psDepositDisplay').textContent = formatNumber(deposit);
+
+            document.getElementById('psBtn45').classList.toggle('is-active', selectedAlbum === '30x45');
+            document.getElementById('psBtn60').classList.toggle('is-active', selectedAlbum === '30x60');
+            document.getElementById('psBtn80').classList.toggle('is-active', selectedAlbum === '30x80');
+
+            document.getElementById('albumBadgeSize').textContent = 'ألبوم ' + displaySize;
+            document.getElementById('albumTierLabel').textContent = meta.label;
+            document.getElementById('albumTierDesc').textContent = meta.desc;
+            document.getElementById('psSelectedAlbumInline').textContent = displaySize;
+
+            const bookVisual = document.getElementById('albumBookVisual');
+            bookVisual.style.width = meta.widthPx + 'px';
+            bookVisual.textContent = displaySize;
+        }
+
+        /* ==================== BOOKING MODAL LOGIC ==================== */
+        function getBookingPackageDetails(key) {
+            switch (key) {
+                case 'fd_with_promo':
+                    return { name: 'باقة اليوم الكامل (Full Day) — بالبرومو', price: appConfig.fdWithPromo };
+                case 'ps_30x45':
+                    return { name: 'باقة السيشن (Photo Session) — ألبوم 30×45', price: appConfig.ps45 };
+                case 'ps_30x60':
+                    return { name: 'باقة السيشن (Photo Session) — ألبوم 30×60', price: appConfig.ps60 };
+                case 'ps_30x80':
+                    return { name: 'باقة السيشن (Photo Session) — ألبوم 30×80', price: appConfig.ps80 };
+                case 'fd_no_promo':
+                default:
+                    return { name: 'باقة اليوم الكامل (Full Day) — بدون برومو', price: appConfig.fdNoPromo };
+            }
+        }
+
+        function openBookingModal(sourcePackage) {
+            const select = document.getElementById('bkPackageSelect');
+            if (sourcePackage === 'fullday') {
+                select.value = selectedFullDay === 'with_promo' ? 'fd_with_promo' : 'fd_no_promo';
+            } else if (sourcePackage === 'session') {
+                select.value = 'ps_' + selectedAlbum;
+            }
             updateBookingSummary();
-            modal.classList.add('is-open');
+            document.getElementById('bookingModal').classList.add('is-open');
         }
 
         function closeBookingModal() {
@@ -2360,97 +2150,101 @@
         }
 
         function updateBookingSummary() {
-            const selectedId = document.getElementById('modalPackageSelect').value;
-            const pkg = getAllPackageOptions().find(p => p.id === selectedId) || getAllPackageOptions()[0];
-            const deposit = pkg.price / 2;
+            const select = document.getElementById('bkPackageSelect');
+            if (!select) return;
+            const info = getBookingPackageDetails(select.value);
+            const deposit = Math.round(info.price / 2);
+            const remaining = info.price - deposit;
 
-            document.getElementById('summaryTotalPrice').textContent = `${formatNumber(pkg.price)} ج.م`;
-            document.getElementById('summaryDepositPrice').textContent = `${formatNumber(deposit)} ج.م`;
-            document.getElementById('summaryRemainingPrice').textContent = `${formatNumber(pkg.price - deposit)} ج.م`;
+            document.getElementById('bkSummaryName').textContent = info.name;
+            document.getElementById('bkSummaryDeposit').textContent = formatNumber(deposit) + ' ج.م';
+            document.getElementById('bkSummaryRemaining').textContent = formatNumber(remaining) + ' ج.م';
+            document.getElementById('bkSummaryTotal').textContent = formatNumber(info.price) + ' L.E';
         }
 
-        function buildReservationMessage() {
-            const selectedId = document.getElementById('modalPackageSelect').value;
-            const pkg = getAllPackageOptions().find(p => p.id === selectedId) || getAllPackageOptions()[0];
-            const clientName = document.getElementById('clientName').value.trim() || 'غير محدد';
-            const eventType = document.getElementById('eventType').value;
-            const eventDate = document.getElementById('eventDate').value || 'يُحدد لاحقاً';
-            const eventLocation = document.getElementById('eventLocation').value.trim() || 'يُحدد لاحقاً';
+        function buildBookingMessage() {
+            const select = document.getElementById('bkPackageSelect');
+            const info = getBookingPackageDetails(select.value);
+            const deposit = Math.round(info.price / 2);
+            const remaining = info.price - deposit;
+            const clientName = (document.getElementById('bkClientName').value || '').trim();
+            const eventDate = (document.getElementById('bkEventDate').value || '').trim();
+            const location = (document.getElementById('bkLocation').value || '').trim();
 
-            return [
-                'مرحباً Mohamed Ayman Photography',
-                'أرغب في الاستفسار وتأكيد حجز الباقة التالية:',
-                '',
-                `📌 *الباقة:* ${pkg.label}`,
-                `💰 *السعر:* ${formatNumber(pkg.price)} ج.م`,
-                `💳 *عربون الحجز (50%):* ${formatNumber(pkg.price / 2)} ج.م`,
-                `👤 *الاسم:* ${clientName}`,
-                `🎉 *نوع المناسبة:* ${eventType}`,
-                `📅 *التاريخ:* ${eventDate}`,
-                `📍 *المكان:* ${eventLocation}`,
-                '',
-                'هل هذا الموعد متاح للحجز؟'
-            ].join('\n');
+            const lines = [
+                'مرحباً Mohamed Ayman Photography 📸',
+                'أرغب في حجز الموعد التالي:',
+                '━━━━━━━━━━━━━━',
+                '• الباقة: ' + info.name,
+                '• إجمالي السعر: ' + formatNumber(info.price) + ' ج.م',
+                '• العربون (50%): ' + formatNumber(deposit) + ' ج.م',
+                '• المتبقي يوم المناسبة: ' + formatNumber(remaining) + ' ج.م'
+            ];
+
+            if (clientName) lines.push('• الاسم: ' + clientName);
+            if (eventDate) lines.push('• تاريخ المناسبة: ' + eventDate);
+            if (location) lines.push('• المكان / القاعة: ' + location);
+            lines.push('━━━━━━━━━━━━━━');
+            lines.push('في انتظار تأكيد الإتاحة وطريقة تحويل العربون، شكراً لك.');
+
+            return lines.join('\n');
         }
 
-        function handleWhatsAppBooking(event) {
-            event.preventDefault();
-            try {
-                const waUrl = `https://wa.me/${getWhatsAppDigits(appConfig.phoneDisplay)}?text=${encodeURIComponent(buildReservationMessage())}`;
-                window.open(waUrl, '_blank', 'noopener,noreferrer');
-                showToast('جاري فتح واتساب لإرسال تفاصيل حجزك...');
-            } catch (err) {
-                showToast('يمكنك نسخ الملخص وإرساله عبر واتساب');
-            }
+        function sendBookingToWhatsApp() {
+            const msg = buildBookingMessage();
+            const waUrl = 'https://wa.me/' + getWhatsAppNumber(appConfig.phoneDisplay) + '?text=' + encodeURIComponent(msg);
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+            showToast('جاري فتح واتساب لإرسال الحجز...');
         }
 
         function copyBookingSummary() {
-            copyTextToClipboard(buildReservationMessage(), 'تم نسخ ملخص الحجز بنجاح');
+            copyTextSafe(buildBookingMessage(), 'تم نسخ تفاصيل الحجز بنجاح');
         }
 
-        function copyPhoneNumber() {
-            copyTextToClipboard(appConfig.phoneDisplay, `تم نسخ الرقم ${appConfig.phoneDisplay}`);
-        }
-
-        function copyAllPackagesText() {
-            const fullText = [
+        /* Copy Full Formatted Price List for WhatsApp */
+        function copyFullPriceList() {
+            const text = [
                 '📸 *Mohamed Ayman Photography*',
-                'قائمة الباقات والأسعار الرسمية:',
+                '*قائمة الباقات والأسعار*',
                 '',
-                '👑 *1) باقة اليوم الكامل (Full Day):*',
-                '• تصوير طوال اليوم (إكسسوارات، ميكب، فستان، بدلة، First Look)',
+                '✨ *1. باقة اليوم الكامل (FULL DAY):*',
+                '• تصوير طوال اليوم',
+                '• نبدأ بتصوير الإكسسوارات والميكب والفستان والبدلة والـ First Look',
                 '• تصوير السيشن عدد صور مفتوح',
-                '• تصوير القاعة كاملة من الزفة لآخر الفرح',
+                '• تصوير القاعة كاملة من الزفة لحد آخر الفرح',
                 '• تسليم الصور على فلاشة + ألبوم 30×45 + تابلوه 40×50',
-                `💰 بدون برومو: ${formatNumber(appConfig.fullDayNoPromo)} ج.م`,
-                `💰 بالبرومو: ${formatNumber(appConfig.fullDayWithPromo)} ج.م`,
+                '💰 بدون برومو: ' + formatNumber(appConfig.fdNoPromo) + ' ج.م',
+                '💰 بالبرومو: ' + formatNumber(appConfig.fdWithPromo) + ' ج.م',
                 '',
-                '✨ *2) باقة السيشن (Photo Session):*',
-                '• ساعة ونص تصوير + عدد صور مفتوح',
+                '✨ *2. باقة السيشن (PHOTO SESSION):*',
+                '• تصوير السيشن (ساعة ونصف) — عدد صور مفتوح',
                 '• ايديت لكل الصور + فلاشة عليها الصور',
-                `💰 ألبوم 30×45: ${formatNumber(appConfig.session45)} ج.م`,
-                `💰 ألبوم 30×60: ${formatNumber(appConfig.session60)} ج.م`,
-                `💰 ألبوم 30×80: ${formatNumber(appConfig.session80)} ج.م`,
+                '💰 ألبوم 30×45: ' + formatNumber(appConfig.ps45) + ' ج.م',
+                '💰 ألبوم 30×60: ' + formatNumber(appConfig.ps60) + ' ج.م',
+                '💰 ألبوم 30×80: ' + formatNumber(appConfig.ps80) + ' ج.م',
                 '',
-                '📝 *ملاحظات:*',
+                '📌 *ملاحظات:*',
                 '• الأسعار غير شاملة رسوم المكان.',
-                '• الحجز يتم بدفع نصف المبلغ، والباقي يوم المناسبة.',
-                `📞 للحجز واتساب: ${appConfig.phoneDisplay}`,
-                `📘 فيسبوك: ${appConfig.facebookUrl}`,
-                `📷 إنستغرام: ${appConfig.instagramUrl}`
+                '• الحجز يتم بدفع نصف المبلغ والباقي يوم المناسبة.',
+                '',
+                '📞 واتساب: ' + appConfig.phoneDisplay,
+                '🔵 فيسبوك: ' + appConfig.fbUrl,
+                '🟣 إنستغرام: ' + appConfig.igUrl
             ].join('\n');
-            copyTextToClipboard(fullText, 'تم نسخ قائمة الأسعار كاملة!');
+
+            copyTextSafe(text, 'تم نسخ قائمة الأسعار كاملة بنجاح');
         }
 
+        /* ==================== ADMIN MODAL LOGIC ==================== */
         function openAdminModal() {
-            document.getElementById('editFullDayNoPromo').value = appConfig.fullDayNoPromo;
-            document.getElementById('editFullDayWithPromo').value = appConfig.fullDayWithPromo;
-            document.getElementById('editSession45').value = appConfig.session45;
-            document.getElementById('editSession60').value = appConfig.session60;
-            document.getElementById('editSession80').value = appConfig.session80;
-            document.getElementById('editPhone').value = appConfig.phoneDisplay;
-            document.getElementById('editFacebookUrl').value = appConfig.facebookUrl;
-            document.getElementById('editInstagramUrl').value = appConfig.instagramUrl;
+            document.getElementById('cfgFdNoPromo').value = appConfig.fdNoPromo;
+            document.getElementById('cfgFdWithPromo').value = appConfig.fdWithPromo;
+            document.getElementById('cfgPs45').value = appConfig.ps45;
+            document.getElementById('cfgPs60').value = appConfig.ps60;
+            document.getElementById('cfgPs80').value = appConfig.ps80;
+            document.getElementById('cfgPhone').value = appConfig.phoneDisplay;
+            document.getElementById('cfgFbUrl').value = appConfig.fbUrl;
+            document.getElementById('cfgIgUrl').value = appConfig.igUrl;
             document.getElementById('adminModal').classList.add('is-open');
         }
 
@@ -2458,41 +2252,74 @@
             document.getElementById('adminModal').classList.remove('is-open');
         }
 
-        function saveAdminSettings(event) {
-            event.preventDefault();
+        function saveAdminSettings() {
+            const fdNoPromo = Math.max(0, Number(document.getElementById('cfgFdNoPromo').value) || DEFAULT_CONFIG.fdNoPromo);
+            const fdWithPromo = Math.max(0, Number(document.getElementById('cfgFdWithPromo').value) || DEFAULT_CONFIG.fdWithPromo);
+            const ps45 = Math.max(0, Number(document.getElementById('cfgPs45').value) || DEFAULT_CONFIG.ps45);
+            const ps60 = Math.max(0, Number(document.getElementById('cfgPs60').value) || DEFAULT_CONFIG.ps60);
+            const ps80 = Math.max(0, Number(document.getElementById('cfgPs80').value) || DEFAULT_CONFIG.ps80);
+            const phoneDisplay = (document.getElementById('cfgPhone').value || '').trim() || DEFAULT_CONFIG.phoneDisplay;
+            const fbUrl = (document.getElementById('cfgFbUrl').value || '').trim() || DEFAULT_CONFIG.fbUrl;
+            const igUrl = (document.getElementById('cfgIgUrl').value || '').trim() || DEFAULT_CONFIG.igUrl;
+
+            appConfig = {
+                fdNoPromo,
+                fdWithPromo,
+                ps45,
+                ps60,
+                ps80,
+                phoneDisplay,
+                fbUrl,
+                igUrl,
+                igHandle: appConfig.igHandle
+            };
+
             try {
-                appConfig.fullDayNoPromo = Number(document.getElementById('editFullDayNoPromo').value) || DEFAULT_CONFIG.fullDayNoPromo;
-                appConfig.fullDayWithPromo = Number(document.getElementById('editFullDayWithPromo').value) || DEFAULT_CONFIG.fullDayWithPromo;
-                appConfig.session45 = Number(document.getElementById('editSession45').value) || DEFAULT_CONFIG.session45;
-                appConfig.session60 = Number(document.getElementById('editSession60').value) || DEFAULT_CONFIG.session60;
-                appConfig.session80 = Number(document.getElementById('editSession80').value) || DEFAULT_CONFIG.session80;
-                appConfig.phoneDisplay = document.getElementById('editPhone').value.trim() || DEFAULT_CONFIG.phoneDisplay;
-                appConfig.facebookUrl = normalizeExternalUrl(document.getElementById('editFacebookUrl').value, DEFAULT_CONFIG.facebookUrl);
-                appConfig.instagramUrl = normalizeExternalUrl(document.getElementById('editInstagramUrl').value, DEFAULT_CONFIG.instagramUrl);
-                localStorage.setItem('ma_photography_config_v4', JSON.stringify(appConfig));
-            } catch (err) { /* ignore storage errors */ }
+                localStorage.setItem('ma_pricing_config_v4', JSON.stringify(appConfig));
+            } catch (err) {
+                /* Storage may be blocked in private previews */
+            }
+
             renderAllPricesAndInfo();
             closeAdminModal();
-            showToast('تم تحديث الأسعار والروابط بنجاح');
+            showToast('تم حفظ الأسعار والإعدادات بنجاح');
         }
 
         function resetDefaultSettings() {
-            try { localStorage.removeItem('ma_photography_config_v4'); } catch (err) { /* ignore */ }
-            appConfig = { ...DEFAULT_CONFIG };
+            appConfig = Object.assign({}, DEFAULT_CONFIG);
+            try {
+                localStorage.removeItem('ma_pricing_config_v4');
+            } catch (err) {
+                /* Ignore storage errors */
+            }
             renderAllPricesAndInfo();
             closeAdminModal();
-            showToast('تمت استعادة الإعدادات الأصلية');
+            showToast('تمت استعادة الإعدادات الافتراضية');
+        }
+
+        /* ==================== THEME & INITIALIZATION ==================== */
+        function updateThemeColorMeta(isLight) {
+            try {
+                const metaTheme = document.querySelector('meta[name="theme-color"]');
+                if (metaTheme) {
+                    metaTheme.setAttribute('content', isLight ? '#faf7f2' : '#0f0c0a');
+                }
+            } catch (err) { /* ignore */ }
         }
 
         function toggleTheme() {
-            const isDark = document.documentElement.classList.toggle('dark');
-            try { localStorage.setItem('ma_theme_v3', isDark ? 'dark' : 'light'); } catch (err) { /* ignore */ }
+            const isLight = document.documentElement.classList.toggle('light');
+            updateThemeColorMeta(isLight);
+            try {
+                localStorage.setItem('ma_theme_v4', isLight ? 'light' : 'dark');
+            } catch (err) { /* ignore */ }
         }
 
         window.addEventListener('DOMContentLoaded', () => {
             try {
-                if (localStorage.getItem('ma_theme_v3') === 'dark') {
-                    document.documentElement.classList.add('dark');
+                if (localStorage.getItem('ma_theme_v4') === 'light') {
+                    document.documentElement.classList.add('light');
+                    updateThemeColorMeta(true);
                 }
             } catch (err) { /* ignore */ }
 
@@ -2502,14 +2329,19 @@
             loadSavedConfig();
             renderAllPricesAndInfo();
 
-            document.getElementById('themeToggleBtn').addEventListener('click', toggleTheme);
-            document.getElementById('openAdminBtn').addEventListener('click', openAdminModal);
+            const themeBtn = document.getElementById('themeToggleBtn');
+            if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
+
+            const adminBtn = document.getElementById('openAdminBtn');
+            if (adminBtn) adminBtn.addEventListener('click', openAdminModal);
 
             ['bookingModal', 'adminModal'].forEach(id => {
                 const modal = document.getElementById(id);
-                modal.addEventListener('click', (e) => {
-                    if (e.target === modal) modal.classList.remove('is-open');
-                });
+                if (modal) {
+                    modal.addEventListener('click', (e) => {
+                        if (e.target === modal) modal.classList.remove('is-open');
+                    });
+                }
             });
 
             document.addEventListener('keydown', (e) => {
